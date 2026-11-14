@@ -3,7 +3,7 @@ IBASE ASIAN POP — SEO DU SITE ET DES IMAGES
 
 Adresse GitHub Pages actuelle : https://ibaseasianpop.github.io/ibase/
 
-Ce ZIP conserve l’interface visible d’origine. Il améliore les métadonnées de l’accueil et des fiches, garde une page dédiée à chaque groupe et ajoute les photos de groupe et de membres au sitemap XML. Le sitemap comprend 122 pages et 740 références d’images. Les fiches utilisent déjà des éléments <img> avec des attributs alt descriptifs. Les pages de BLACKPINK et de XLOV sont accessibles directement :
+Ce ZIP conserve l’interface visible d’origine. Il améliore les métadonnées de l’accueil et des fiches, garde une page dédiée à chaque groupe et ajoute les photos de groupe et de membres au sitemap XML. Le sitemap comprend 122 pages et 740 références d’images. Chaque fiche de groupe ouvre d’abord l’application IBASE d’origine, directement sur ce groupe; son texte HTML indexable reste présent sous l’application. Les fiches utilisent des éléments <img> et des attributs alt descriptifs. Les pages de BLACKPINK et de XLOV sont accessibles directement :
 https://ibaseasianpop.github.io/ibase/groupes/blackpink.html
 https://ibaseasianpop.github.io/ibase/groupes/xlov.html
 
