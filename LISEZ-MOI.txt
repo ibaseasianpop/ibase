@@ -1,17 +1,23 @@
-IBASE ASIAN POP — VERSION AVEC TON LOGO ET PAGES DE GROUPES
-===========================================================
+IBASE ASIAN POP — SEO DU SITE ET DES IMAGES
+==========================================
 
-Adresse GitHub Pages : https://ibaseasianpop.github.io/ibase/
+Adresse GitHub Pages actuelle : https://ibaseasianpop.github.io/ibase/
 
-Cette version inclut ton logo fourni dans l’en-tête, comme favicon, comme icône mobile et comme image de partage. Elle contient une page HTML SEO dédiée pour chacun des 117 groupes du catalogue, les pages K-pop/J-pop/C-pop/T-pop, robots.txt et un sitemap de 122 URL. Aucun CNAME n’est inclus : la version ne redirige pas vers ibaseasianpop.com.
+Ce ZIP conserve l’interface visible d’origine. Il améliore les métadonnées de l’accueil et des fiches, garde une page dédiée à chaque groupe et ajoute les photos de groupe et de membres au sitemap XML. Le sitemap comprend 122 pages et 740 références d’images. Les fiches utilisent déjà des éléments <img> avec des attributs alt descriptifs. Les pages de BLACKPINK et de XLOV sont accessibles directement :
+https://ibaseasianpop.github.io/ibase/groupes/blackpink.html
+https://ibaseasianpop.github.io/ibase/groupes/xlov.html
 
-MISE À JOUR DU DÉPÔT
---------------------
+Le logo IBASE est bien inclus et servi comme favicon à l’adresse /ibase/assets/ibase-logo.png. Toutefois, l’adresse actuelle est un sous-dossier du domaine github.io. Google indique qu’un sous-dossier ne peut pas avoir séparément son propre nom de site ou favicon dans les résultats ; l’icône générique affichée par Google n’est donc pas corrigée par de simples balises ajoutées sous /ibase/.
+
+Pour que Google puisse associer plus clairement le nom IBASE et son logo au site, il faudra publier IBASE à la racine de l’hôte https://ibaseasianpop.github.io/ en créant/activant le dépôt GitHub Pages nommé « ibaseasianpop.github.io », ou utiliser un domaine personnalisé correctement configuré. La racine de l’hôte n’est pas publiée actuellement. Ce ZIP, lui, garde l’adresse existante /ibase/ ; il ne change pas ton URL.
+
+MISE À JOUR DU SITE ACTUEL
+--------------------------
 1. Décompresse le ZIP.
-2. Dans GitHub → dépôt « ibase » → onglet Code, remplace les fichiers et dossiers à la racine par TOUT le contenu du ZIP. N’envoie pas le ZIP lui-même.
-3. Supprime dans GitHub l’ancien fichier CNAME s’il existe encore, ainsi que les anciennes pages de groupe qui ne figurent plus dans le nouveau ZIP.
-4. Settings → Pages : déploiement depuis la branche main et le dossier /(root). Laisse Custom domain vide pour utiliser l’adresse gratuite.
-5. Attends le déploiement. Vérifie l’accueil, https://ibaseasianpop.github.io/ibase/groupes/blackpink.html et https://ibaseasianpop.github.io/ibase/groupes/xlov.html.
-6. Dans Google Search Console, inspecte et demande l’indexation de l’accueil, des pages Blackpink et XLOV ; soumets https://ibaseasianpop.github.io/ibase/sitemap.xml.
+2. Dans GitHub → dépôt « ibase », envoie à la racine le contenu décompressé (pas le ZIP lui-même) et remplace les fichiers de même nom.
+3. Supprime l’ancien fichier CNAME s’il existe. Laisse le domaine personnalisé vide tant que son DNS n’est pas correctement configuré.
+4. Dans Settings → Pages, garde la branche main et le dossier /(root), puis attends la fin du déploiement.
+5. Vérifie que l’accueil, la fiche BLACKPINK, la fiche XLOV et https://ibaseasianpop.github.io/ibase/sitemap.xml s’ouvrent.
+6. Dans Google Search Console, soumets ce sitemap. Demande ensuite l’indexation des fiches importantes avec l’outil d’inspection d’URL.
 
-Google peut garder son ancien extrait et son ancienne favicon dans ses résultats pendant un certain temps. Le site sert maintenant le nom « IBASE Asian Pop » et le logo fourni ; Google choisit quand reprendre ces informations et ne garantit ni le délai, ni l’affichage exact, ni le classement pour une requête comme « XLOV ».
+Google choisit les résultats, les images, le nom de site et le favicon qu’il affiche. Le sitemap aide à découvrir les pages et images, mais ne garantit ni leur indexation, ni une place précise dans les résultats Google ou Google Images. Le recrawl peut prendre plusieurs jours ou semaines.
