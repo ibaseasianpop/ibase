@@ -1,23 +1,31 @@
-IBASE ASIAN POP — SEO DU SITE ET DES IMAGES
-==========================================
+IBASE ASIAN POP — VERSION AVEC LES GRENOUILLES DE L’IMAGE
+==========================================================
 
-Adresse GitHub Pages actuelle : https://ibaseasianpop.github.io/ibase/
+Cette version conserve l’interface d’origine. Dans chacune des six fiches membre d’UNCHILD, elle affiche une seule grenouille découpée depuis l’image que tu as fournie, teintée pour correspondre à la couleur du membre et animée (petite course, saut et danse). Les photos originales ne sont pas redessinées.
 
-Ce ZIP conserve l’interface visible d’origine. Il améliore les métadonnées de l’accueil et des fiches, garde une page dédiée à chaque groupe et ajoute les photos de groupe et de membres au sitemap XML. Le sitemap comprend 122 pages et 740 références d’images. Chaque fiche de groupe ouvre d’abord l’application IBASE d’origine, directement sur ce groupe; son texte HTML indexable reste présent sous l’application. Les fiches utilisent des éléments <img> et des attributs alt descriptifs. Les pages de BLACKPINK et de XLOV sont accessibles directement :
-https://ibaseasianpop.github.io/ibase/groupes/blackpink.html
-https://ibaseasianpop.github.io/ibase/groupes/xlov.html
+Les pages HTML de groupes, les métadonnées SEO, le logo/favicon, robots.txt et le sitemap XML sont conservés. Les pages BLACKPINK et XLOV restent directement accessibles à leurs URLs dédiées.
 
-Le logo IBASE est bien inclus et servi comme favicon à l’adresse /ibase/assets/ibase-logo.png. Toutefois, l’adresse actuelle est un sous-dossier du domaine github.io. Google indique qu’un sous-dossier ne peut pas avoir séparément son propre nom de site ou favicon dans les résultats ; l’icône générique affichée par Google n’est donc pas corrigée par de simples balises ajoutées sous /ibase/.
+IMPORTANT — URL DU NOUVEL HÉBERGEUR
+-----------------------------------
+Les adresses absolues du sitemap et des balises SEO pointent encore vers l’ancien site GitHub Pages : https://ibaseasianpop.github.io/ibase/ . Le site pourra s’afficher sur Netlify, mais il faut remplacer ces adresses par la nouvelle URL Netlify avant de soumettre le sitemap à Google. Après la publication, envoie la nouvelle adresse se terminant par .netlify.app pour que le sitemap, robots.txt et les URL canoniques soient alignés.
 
-Pour que Google puisse associer plus clairement le nom IBASE et son logo au site, il faudra publier IBASE à la racine de l’hôte https://ibaseasianpop.github.io/ en créant/activant le dépôt GitHub Pages nommé « ibaseasianpop.github.io », ou utiliser un domaine personnalisé correctement configuré. La racine de l’hôte n’est pas publiée actuellement. Ce ZIP, lui, garde l’adresse existante /ibase/ ; il ne change pas ton URL.
+TRANSFÉRER LE SITE SUR NETLIFY — GRATUIT, SANS GITHUB
+-----------------------------------------------------
+1. Décompresse ce ZIP sur ton ordinateur.
+2. Va sur https://app.netlify.com/drop et crée un compte gratuit ou connecte-toi.
+3. Glisse dans Netlify le dossier qui contient directement index.html, robots.txt, sitemap.xml, assets/ et groupes/ (ou le ZIP complet).
+4. Quand le site est créé, copie son adresse se terminant par .netlify.app. Si le nom ibaseasianpop est disponible, tu peux le choisir; sinon Netlify proposera un autre nom.
+5. Dans Netlify, vérifie que le site de production est réglé sur « Public » (pas « Private »), puis envoie-moi la nouvelle adresse.
+6. Attends que je mette à jour les adresses absolues du sitemap/robots et des pages avant de soumettre le sitemap Netlify à Google Search Console.
 
-MISE À JOUR DU SITE ACTUEL
---------------------------
-1. Décompresse le ZIP.
-2. Dans GitHub → dépôt « ibase », envoie à la racine le contenu décompressé (pas le ZIP lui-même) et remplace les fichiers de même nom.
-3. Supprime l’ancien fichier CNAME s’il existe. Laisse le domaine personnalisé vide tant que son DNS n’est pas correctement configuré.
-4. Dans Settings → Pages, garde la branche main et le dossier /(root), puis attends la fin du déploiement.
-5. Vérifie que l’accueil, la fiche BLACKPINK, la fiche XLOV et https://ibaseasianpop.github.io/ibase/sitemap.xml s’ouvrent.
-6. Dans Google Search Console, soumets ce sitemap. Demande ensuite l’indexation des fiches importantes avec l’outil d’inspection d’URL.
+Le forfait Netlify Free est à 0 $ et inclut 300 crédits mensuels avec une limite stricte; les déploiements de production et le trafic consomment des crédits. Il n’y a pas d’option de recharge automatique sur Free. Vérifie toujours les limites affichées dans ton tableau de bord.
 
-Google choisit les résultats, les images, le nom de site et le favicon qu’il affiche. Le sitemap aide à découvrir les pages et images, mais ne garantit ni leur indexation, ni une place précise dans les résultats Google ou Google Images. Le recrawl peut prendre plusieurs jours ou semaines.
+L’indexation Google n’est jamais garantie : même avec des pages dédiées et un sitemap correct, Google choisit quand indexer les pages et quels résultats afficher.
+
+MISE À JOUR DE L’ANCIEN SITE GITHUB (si tu décides finalement de le garder)
+----------------------------------------------------------------------------
+1. Envoie à la racine du dépôt « ibase » le contenu décompressé (pas le ZIP lui-même) et remplace les fichiers de même nom.
+2. Supprime l’ancien fichier CNAME s’il existe, sauf si tu as un domaine réellement configuré.
+3. Dans Settings → Pages, garde la branche main et le dossier /(root), puis attends la fin du déploiement.
+4. Vérifie l’accueil, les fiches des groupes et https://ibaseasianpop.github.io/ibase/sitemap.xml.
+5. Sur Google Search Console, soumets le sitemap correspondant à l’hébergement réellement choisi.

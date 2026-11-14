@@ -1151,65 +1151,22 @@ footer {
 .member-page[data-uc-color] .member-page-hero{position:relative;min-height:132px;padding-right:118px}
 .member-page[data-uc-color] .member-page-hero h2{max-width:100%;margin:0}
 .uc-frog-stage{position:absolute;right:10px;top:50%;width:98px;height:118px;transform:translateY(-50%);display:grid;place-items:center;pointer-events:none;z-index:4;overflow:visible}
-.uc-frog-stage svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 5px 4px rgba(0,0,0,.16))}
-.uc-frog-figure{transform-box:fill-box;transform-origin:50% 80%;animation:ucFrogFigure 6.8s ease-in-out infinite}
-.uc-frog-arm-left,.uc-frog-arm-right,.uc-frog-leg-left,.uc-frog-leg-right{transform-box:fill-box}
-.uc-frog-arm-left{transform-origin:90% 20%;animation:ucFrogArmLeft 6.8s ease-in-out infinite}
-.uc-frog-arm-right{transform-origin:10% 20%;animation:ucFrogArmRight 6.8s ease-in-out infinite}
-.uc-frog-leg-left{transform-origin:85% 15%;animation:ucFrogLegLeft 6.8s ease-in-out infinite}
-.uc-frog-leg-right{transform-origin:15% 15%;animation:ucFrogLegRight 6.8s ease-in-out infinite}
+.uc-frog-stage img.uc-frog-sticker{display:block;width:100%;height:100%;object-fit:contain;overflow:visible;transform-origin:50% 88%;filter:drop-shadow(0 5px 4px rgba(0,0,0,.16));animation:ucFrogStickerMoves 7.4s ease-in-out infinite;will-change:transform}
+.uc-frog-stage img.uc-frog-sticker.uc-frog-blue{filter:hue-rotate(31deg) saturate(1.12) drop-shadow(0 5px 4px rgba(0,0,0,.16))}
 .uc-frog-stage.is-paused *{animation-play-state:paused!important}
-@keyframes ucFrogFigure{
-  0%,16%,78%,100%{transform:translate(0,0) rotate(0) scale(1,1)}
-  5%{transform:translate(-3px,-3px) rotate(-3deg) scale(1.03,.97)}
-  10%{transform:translate(4px,0) rotate(3deg) scale(.98,1.02)}
-  18%{transform:translate(0,-22px) rotate(-5deg) scale(1.02,.98)}
-  25%{transform:translate(0,2px) rotate(0) scale(1.12,.84)}
-  32%,40%{transform:translate(0,0) rotate(0) scale(1,1)}
-  48%{transform:translate(0,-2px) rotate(10deg) scale(1.02,.98)}
-  54%{transform:translate(0,0) rotate(-10deg) scale(.98,1.02)}
-  60%{transform:translate(0,-2px) rotate(10deg) scale(1.02,.98)}
-  66%,72%{transform:translate(0,0) rotate(-5deg) scale(1,1)}
-}
-@keyframes ucFrogArmLeft{
-  0%,12%,80%,100%{transform:rotate(26deg)}
-  6%{transform:rotate(-24deg)}
-  18%,30%{transform:rotate(-48deg)}
-  36%,42%{transform:rotate(0)}
-  50%{transform:rotate(-62deg)}
-  58%{transform:rotate(18deg)}
-  66%{transform:rotate(-48deg)}
-  74%{transform:rotate(10deg)}
-}
-@keyframes ucFrogArmRight{
-  0%,12%,80%,100%{transform:rotate(-26deg)}
-  6%{transform:rotate(24deg)}
-  18%,30%{transform:rotate(48deg)}
-  36%,42%{transform:rotate(0)}
-  50%{transform:rotate(24deg)}
-  58%{transform:rotate(-58deg)}
-  66%{transform:rotate(18deg)}
-  74%{transform:rotate(-52deg)}
-}
-@keyframes ucFrogLegLeft{
-  0%,12%,80%,100%{transform:rotate(-24deg)}
-  6%{transform:rotate(28deg)}
-  18%,30%{transform:rotate(18deg)}
-  36%,42%{transform:rotate(0)}
-  50%{transform:rotate(-25deg)}
-  58%{transform:rotate(22deg)}
-  66%{transform:rotate(-18deg)}
-  74%{transform:rotate(20deg)}
-}
-@keyframes ucFrogLegRight{
-  0%,12%,80%,100%{transform:rotate(24deg)}
-  6%{transform:rotate(-28deg)}
-  18%,30%{transform:rotate(-18deg)}
-  36%,42%{transform:rotate(0)}
-  50%{transform:rotate(22deg)}
-  58%{transform:rotate(-25deg)}
-  66%{transform:rotate(20deg)}
-  74%{transform:rotate(-18deg)}
+@keyframes ucFrogStickerMoves{
+  0%,12%,100%{transform:translate(0,0) rotate(0) scale(1)}
+  4%{transform:translate(-3px,1px) rotate(-5deg) scale(.96,1.04)}
+  8%{transform:translate(3px,0) rotate(5deg) scale(1.04,.96)}
+  18%{transform:translate(0,-26px) rotate(-7deg) scale(.98,1.04)}
+  25%{transform:translate(0,0) rotate(0) scale(1.12,.84)}
+  32%,38%{transform:translate(0,0) rotate(0) scale(1,1)}
+  45%{transform:translate(0,-2px) rotate(-11deg) scale(1.02,.98)}
+  51%{transform:translate(0,0) rotate(11deg) scale(.98,1.02)}
+  57%{transform:translate(0,-2px) rotate(-9deg) scale(1.02,.98)}
+  63%,69%{transform:translate(0,0) rotate(5deg) scale(1,1)}
+  82%{transform:translate(-3px,0) rotate(-4deg) scale(.97,1.03)}
+  90%{transform:translate(3px,-1px) rotate(4deg) scale(1.03,.97)}
 }
 @media(max-width:600px){.member-page[data-uc-color] .member-page-hero{min-height:112px;padding:22px 88px 22px 14px}.uc-frog-stage{right:3px;width:78px;height:96px}}
 @media(prefers-reduced-motion:reduce){.uc-intro{display:none}.uc-frog-stage *{animation:none!important;transition:none!important}}
@@ -9870,33 +9827,16 @@ function ucShade(hex, k) {
     const f = function(v) { return Math.max(0, Math.min(255, Math.round(v * (1 + k)))); };
     return "#" + [f(n >> 16), f((n >> 8) & 255), f(n & 255)].map(function(v) { return v.toString(16).padStart(2, "0"); }).join("");
 }
-function ucMemberFrogSvg(color) {
-    if (!/^#[0-9a-f]{6}$/i.test(color || "")) return "";
-    const light = ucShade(color, .34), dark = ucShade(color, -.40), deeper = ucShade(color, -.58);
-    return "<svg class='uc-frog-3d' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180' aria-hidden='true' focusable='false'>" +
-      "<defs>" +
-        "<linearGradient id='ucFrogSkin' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='" + light + "'/><stop offset='.46' stop-color='" + color + "'/><stop offset='1' stop-color='" + dark + "'/></linearGradient>" +
-        "<radialGradient id='ucFrogBelly' cx='.38' cy='.28' r='.78'><stop offset='0' stop-color='#fffde9'/><stop offset='.64' stop-color='#fff4db'/><stop offset='1' stop-color='#e9cda9'/></radialGradient>" +
-        "<radialGradient id='ucFrogEye' cx='.34' cy='.24' r='.8'><stop offset='0' stop-color='#fff'/><stop offset='.72' stop-color='#f5f3ee'/><stop offset='1' stop-color='#c9c5bd'/></radialGradient>" +
-        "<linearGradient id='ucFrogFoot' x1='0' y1='0' x2='0' y2='1'><stop stop-color='" + light + "'/><stop offset='1' stop-color='" + dark + "'/></linearGradient>" +
-      "</defs>" +
-      "<ellipse cx='90' cy='163' rx='38' ry='7' fill='#1e1832' opacity='.17'/>" +
-      "<g class='uc-frog-figure'>" +
-        "<g class='uc-frog-leg-left'><path d='M70 116C60 124 54 136 49 146c-3 7 1 12 9 12 10 0 18-8 25-14l8-16' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='2.5' stroke-linejoin='round'/><ellipse cx='55' cy='153' rx='15' ry='8' fill='url(#ucFrogFoot)'/><circle cx='43' cy='151' r='3' fill='" + light + "'/><circle cx='47' cy='157' r='2.7' fill='" + light + "'/></g>" +
-        "<g class='uc-frog-leg-right'><path d='M110 116c10 8 16 20 21 30 3 7-1 12-9 12-10 0-18-8-25-14l-8-16' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='2.5' stroke-linejoin='round'/><ellipse cx='125' cy='153' rx='15' ry='8' fill='url(#ucFrogFoot)'/><circle cx='137' cy='151' r='3' fill='" + light + "'/><circle cx='133' cy='157' r='2.7' fill='" + light + "'/></g>" +
-        "<g class='uc-frog-arm-left'><path d='M60 83C47 82 39 91 33 103c-4 8 1 13 8 11l17-13' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='2.5' stroke-linejoin='round'/><ellipse cx='36' cy='109' rx='10' ry='7' fill='url(#ucFrogFoot)'/><circle cx='28' cy='105' r='2.6' fill='" + light + "'/><circle cx='28' cy='111' r='2.6' fill='" + light + "'/></g>" +
-        "<g class='uc-frog-arm-right'><path d='M120 83c13-1 21 8 27 20 4 8-1 13-8 11l-17-13' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='2.5' stroke-linejoin='round'/><ellipse cx='144' cy='109' rx='10' ry='7' fill='url(#ucFrogFoot)'/><circle cx='152' cy='105' r='2.6' fill='" + light + "'/><circle cx='152' cy='111' r='2.6' fill='" + light + "'/></g>" +
-        "<ellipse cx='90' cy='111' rx='37' ry='40' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='3'/>" +
-        "<ellipse cx='90' cy='119' rx='22' ry='26' fill='url(#ucFrogBelly)' opacity='.96'/>" +
-        "<ellipse cx='76' cy='96' rx='8' ry='5' fill='#fff' opacity='.28' transform='rotate(-35 76 96)'/>" +
-        "<path d='M48 69c-7-17 0-32 13-36 10-3 18 4 25 10 2 2 6 3 9 3s7-1 9-3c7-6 15-13 25-10 13 4 20 19 13 36-7 18-24 27-52 27S55 87 48 69Z' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='3'/>" +
-        "<ellipse cx='64' cy='43' rx='18' ry='21' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='2.5'/><ellipse cx='116' cy='43' rx='18' ry='21' fill='url(#ucFrogSkin)' stroke='" + deeper + "' stroke-width='2.5'/>" +
-        "<ellipse cx='65' cy='42' rx='11' ry='13' fill='url(#ucFrogEye)'/><ellipse cx='115' cy='42' rx='11' ry='13' fill='url(#ucFrogEye)'/>" +
-        "<ellipse cx='68' cy='43' rx='5.6' ry='7' fill='#192033'/><ellipse cx='112' cy='43' rx='5.6' ry='7' fill='#192033'/>" +
-        "<circle cx='70' cy='40' r='2.1' fill='#fff'/><circle cx='114' cy='40' r='2.1' fill='#fff'/>" +
-        "<path d='M62 76q28 20 56 0' fill='none' stroke='" + deeper + "' stroke-width='3.2' stroke-linecap='round'/>" +
-        "<circle cx='52' cy='70' r='4' fill='" + light + "' opacity='.66'/><circle cx='128' cy='70' r='4' fill='" + light + "' opacity='.66'/>" +
-      "</g></svg>";
+function ucMemberFrogAsset(color) {
+    const assets = {
+        "#2f6bff": { file: "cyan.png", blue: true },
+        "#1ec8d6": { file: "cyan.png", blue: false },
+        "#ffd21f": { file: "yellow.png", blue: false },
+        "#ff2d9a": { file: "pink.png", blue: false },
+        "#9b5de5": { file: "purple.png", blue: false },
+        "#2ecc71": { file: "green.png", blue: false }
+    };
+    return assets[String(color || "").toLowerCase()] || null;
 }
 function ucMemberFrogStop() {
     clearTimeout(ucMFPending);
@@ -9914,9 +9854,15 @@ function ucMemberFrogStart(color, page) {
     if (!page || page.dataset.ucColor !== color || !page.getClientRects().length) return;
     const stage = page.querySelector(".uc-frog-stage");
     if (!stage) return;
-    const svg = ucMemberFrogSvg(color);
-    if (!svg) return;
-    stage.innerHTML = svg;
+    const frog = ucMemberFrogAsset(color);
+    if (!frog) return;
+    const image = document.createElement("img");
+    image.className = "uc-frog-sticker" + (frog.blue ? " uc-frog-blue" : "");
+    image.src = new URL("assets/unchild-frogs/" + frog.file, document.baseURI).href;
+    image.alt = "";
+    image.draggable = false;
+    image.decoding = "async";
+    stage.replaceChildren(image);
     function active() { return page.isConnected && stage.isConnected && page.getClientRects().length > 0; }
     function visibility() {
         if (!active()) { ucMemberFrogStop(); return; }
