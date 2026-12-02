@@ -1445,7 +1445,7 @@ footer {
         <a href="#groups" id="groupsLink">Groups</a>
         <a href="#" id="glossaryLink">Définitions</a>
         <a href="#" id="calendarLink">Calendrier</a>
-        <a href="#dailyNews">New</a>
+        <a href="news.html" id="newsLink">News</a>
         <a href="#about">About</a>
         <a href="#creator" id="creatorLink">Réseaux</a>
     </nav>
@@ -1687,28 +1687,6 @@ footer {
     </div>
 
     <div class="group-grid" id="soloGrid"></div>
-
-</section>
-
-<!-- ACTUALITÉS DU JOUR : flux d'articles K-pop mis à jour automatiquement -->
-<section id="dailyNews">
-    <div class="section-heading news-heading">
-        <div>
-            <span class="news-eyebrow">IBASE · TOUTES LES NOUVELLES</span>
-            <h2>Actualités</h2>
-            <p id="newsDate">Les dernières actualités K-pop, mises à jour chaque jour.</p>
-        </div>
-        <button type="button" class="news-refresh" id="newsRefresh" aria-label="Réafficher les actualités vérifiées">↻ Réafficher</button>
-    </div>
-    <div class="news-toolbar">
-        <span class="news-live-dot"></span>
-        <span id="newsStatus">Recherche des dernières actualités…</span>
-        <span class="news-timezone">Heure française</span>
-    </div>
-    <div class="news-grid" id="dailyNewsGrid" aria-live="polite">
-        <article class="news-loading">✨ Chargement des actualités K-pop…</article>
-    </div>
-    <p class="news-source-note">Les rubriques « Concerts et événements » et « Semaine prochaine » listent des événements programmés : les dates peuvent encore changer.</p>
 
 </section>
 
@@ -8927,13 +8905,13 @@ const AUTO_LANG = (navigator.language || navigator.userLanguage || "en").toLower
 const AUTO_LOCALE = AUTO_LANG.startsWith("fr") ? "fr" : AUTO_LANG.startsWith("ko") ? "ko" : AUTO_LANG.startsWith("ja") ? "ja" : AUTO_LANG.startsWith("zh") ? "zh" : AUTO_LANG.startsWith("es") ? "es" : AUTO_LANG.startsWith("de") ? "de" : "en";
 document.documentElement.lang = AUTO_LOCALE;
 const UI_TRANSLATIONS = {
-  fr:{home:"Accueil", groups:"Groupes", definitions:"Définitions", calendar:"Calendrier", profiles:"New", about:"À propos", networks:"Réseaux", search:"Rechercher", members:"Membres", official:"Réseaux officiels", bias:"Choisir comme bias", votes:"vote(s)", biasHelp:"Vote pour ton bias : les membres les plus votés montent en haut."},
-  en:{home:"Home", groups:"Groups", definitions:"Definitions", calendar:"Calendar", profiles:"New", about:"About", networks:"Networks", search:"Search", members:"Members", official:"Official socials", bias:"Choose as bias", votes:"vote(s)", biasHelp:"Vote for your bias: the most voted members move to the top."},
-  ko:{home:"홈", groups:"그룹", definitions:"정의", calendar:"캘린더", profiles:"New", about:"소개", networks:"소셜", search:"검색", members:"멤버", official:"공식 소셜", bias:"최애로 투표", votes:"표", biasHelp:"최애에게 투표하세요. 가장 많이 투표된 멤버가 위로 올라갑니다."},
-  ja:{home:"ホーム", groups:"グループ", definitions:"用語", calendar:"カレンダー", profiles:"New", about:"概要", networks:"SNS", search:"検索", members:"メンバー", official:"公式SNS", bias:"推しに投票", votes:"票", biasHelp:"推しに投票すると、票の多いメンバーが上に移動します。"},
-  zh:{home:"首页", groups:"团体", definitions:"定义", calendar:"日历", profiles:"New", about:"关于", networks:"社交账号", search:"搜索", members:"成员", official:"官方社交账号", bias:"投票选择本命", votes:"票", biasHelp:"为你的本命投票，票数最高的成员会排在前面。"},
-  es:{home:"Inicio", groups:"Grupos", definitions:"Definiciones", calendar:"Calendario", profiles:"New", about:"Acerca de", networks:"Redes", search:"Buscar", members:"Miembros", official:"Redes oficiales", bias:"Elegir como bias", votes:"voto(s)", biasHelp:"Vota por tu bias: los miembros más votados suben al principio."},
-  de:{home:"Startseite", groups:"Gruppen", definitions:"Definitionen", calendar:"Kalender", profiles:"New", about:"Über uns", networks:"Netzwerke", search:"Suchen", members:"Mitglieder", official:"Offizielle Netzwerke", bias:"Als Bias wählen", votes:"Stimme(n)", biasHelp:"Stimme für deinen Bias ab: meistgewählte Mitglieder stehen oben."}
+  fr:{home:"Accueil", groups:"Groupes", definitions:"Définitions", calendar:"Calendrier", profiles:"Actualités", about:"À propos", networks:"Réseaux", search:"Rechercher", members:"Membres", official:"Réseaux officiels", bias:"Choisir comme bias", votes:"vote(s)", biasHelp:"Vote pour ton bias : les membres les plus votés montent en haut."},
+  en:{home:"Home", groups:"Groups", definitions:"Definitions", calendar:"Calendar", profiles:"News", about:"About", networks:"Networks", search:"Search", members:"Members", official:"Official socials", bias:"Choose as bias", votes:"vote(s)", biasHelp:"Vote for your bias: the most voted members move to the top."},
+  ko:{home:"홈", groups:"그룹", definitions:"정의", calendar:"캘린더", profiles:"뉴스", about:"소개", networks:"소셜", search:"검색", members:"멤버", official:"공식 소셜", bias:"최애로 투표", votes:"표", biasHelp:"최애에게 투표하세요. 가장 많이 투표된 멤버가 위로 올라갑니다."},
+  ja:{home:"ホーム", groups:"グループ", definitions:"用語", calendar:"カレンダー", profiles:"ニュース", about:"概要", networks:"SNS", search:"検索", members:"メンバー", official:"公式SNS", bias:"推しに投票", votes:"票", biasHelp:"推しに投票すると、票の多いメンバーが上に移動します。"},
+  zh:{home:"首页", groups:"团体", definitions:"定义", calendar:"日历", profiles:"新闻", about:"关于", networks:"社交账号", search:"搜索", members:"成员", official:"官方社交账号", bias:"投票选择本命", votes:"票", biasHelp:"为你的本命投票，票数最高的成员会排在前面。"},
+  es:{home:"Inicio", groups:"Grupos", definitions:"Definiciones", calendar:"Calendario", profiles:"Noticias", about:"Acerca de", networks:"Redes", search:"Buscar", members:"Miembros", official:"Redes oficiales", bias:"Elegir como bias", votes:"voto(s)", biasHelp:"Vota por tu bias: los miembros más votados suben al principio."},
+  de:{home:"Startseite", groups:"Gruppen", definitions:"Definitionen", calendar:"Kalender", profiles:"News", about:"Über uns", networks:"Netzwerke", search:"Suchen", members:"Mitglieder", official:"Offizielle Netzwerke", bias:"Als Bias wählen", votes:"Stimme(n)", biasHelp:"Stimme für deinen Bias ab: meistgewählte Mitglieder stehen oben."}
 };
 function uiText(key){ return (UI_TRANSLATIONS[AUTO_LOCALE] || UI_TRANSLATIONS.en)[key] || UI_TRANSLATIONS.en[key] || key; }
 function applyAutoLanguage(){
@@ -9595,7 +9573,7 @@ document.getElementById("groupsLink").addEventListener("click", function(e) {
     e.preventDefault();
     showBrowser(false);
 });
-document.querySelectorAll("nav a:not(#creatorLink):not(#groupsLink):not(#glossaryLink):not(#calendarLink), .logo").forEach(function(a) {
+document.querySelectorAll("nav a:not(#creatorLink):not(#groupsLink):not(#glossaryLink):not(#calendarLink):not(#newsLink), .logo").forEach(function(a) {
     a.addEventListener("click", function() {
         groupsView.style.display = "none";
         glossaryView.style.display = "none";
@@ -10659,26 +10637,7 @@ document.head.appendChild(style);
 </script>
 
 
-<script>
-/* IBASE — actualités transmises par l'utilisateur : chaque carte ouvre son article original. */
-(function(){
-  const grid=document.getElementById('dailyNewsGrid');
-  const status=document.getElementById('newsStatus');
-  const dateLabel=document.getElementById('newsDate');
-  const refresh=document.getElementById('newsRefresh');
-  if(!grid||!status||!dateLabel)return;
-  const sections=[{"title":"Streaming · rétrospectives 2026","note":"Annonces vérifiées auprès des salles de presse officielles de Spotify et Apple Music.","items":[{"tag":"SPOTIFY · 2 DÉCEMBRE 2026","title":"Spotify Wrapped 2026 est disponible","desc":"Spotify a lancé Wrapped le 2 décembre. Parmi les nouveautés : Intro Track, Listening Receipts, Audio Twin et Time Machine.","source":"Spotify Newsroom","url":"https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"},{"tag":"APPLE MUSIC · 30 NOVEMBRE 2026","title":"Apple Music Replay ’26 ajoute Replay All Time","desc":"La rétrospective annuelle a été repensée. Replay All Time offre aux abonnés admissibles un tableau de bord de leur historique d’écoute complet, disponible toute l’année.","source":"Apple Newsroom","url":"https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/"}]},{"title":"Sorties annoncées","note":"Dates précises publiées par les artistes ou leurs labels; le titre reste à annoncer lorsqu’il n’est pas communiqué.","items":[{"tag":"ALBUM SOLO · 4 DÉCEMBRE","title":"Mark Lee — WINDMILL","desc":"L’album studio solo de Mark Lee est annoncé pour le 4 décembre à 14 h, heure coréenne.","source":"Upper Room · annonce officielle","url":"https://www.instagram.com/p/DgRdHfYoxMz/"},{"tag":"NMIXX · 9 DÉCEMBRE","title":"NMIXX publie N=MIXX au Japon","desc":"Le best album japonais de débuts de NMIXX, N=MIXX, est annoncé pour le 9 décembre 2026.","source":"JYP Japan · fiche officielle","url":"https://jypj-store.com/en/products/nm26-nmx-0006"},{"tag":"KO1KEYZ · 14 DÉCEMBRE","title":"KO1KEYZ — White Love","desc":"Le single numérique White Love est annoncé pour le 14 décembre 2026.","source":"KO1KEYZ · compte officiel","url":"https://x.com/KO1KEYZofficial/status/2124699468108841223/photo/1"},{"tag":"COLLABORATION · 14 DÉCEMBRE","title":"JEONGHAN et Ryosuke Yamada — Afterglow","desc":"Le membre de SEVENTEEN et l’artiste japonais sortiront le single numérique Afterglow le 14 décembre.","source":"Storm Labels · annonce officielle","url":"https://web.storm-labels.co.jp/s/st/news/detail/14667?ima=0505"},{"tag":"ZEROBASEONE · 18 JANVIER 2027","title":"ZEROBASEONE annonce un nouvel album","desc":"Le groupe confirme une sortie le 18 janvier 2027; le titre de l’album et la liste des morceaux ne sont pas encore annoncés.","source":"ZEROBASEONE · compte officiel","url":"https://x.com/ZB1_official/status/2126150257050595725/photo/1"}]}];
-   const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const card=a=>'<article class="news-card"><div class="news-card-top"><span class="news-category">'+esc(a.tag)+'</span></div><h3>'+esc(a.title)+'</h3><p>'+esc(a.desc)+'</p>'+(a.source?'<div class="news-card-bottom"><span>'+esc(a.source)+'</span></div>':'')+(a.url?'<a class="news-source-link" href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>':'')+'</article>';
-  function render(){
-    dateLabel.textContent='Actualités vérifiées le 2 décembre 2026 · sources officielles.';
-    grid.innerHTML=sections.map(sec=>'<h3 class="news-group-title">'+esc(sec.title)+' <small>('+sec.items.length+')</small></h3><p class="news-group-note">'+esc(sec.note)+'</p><div class="news-grid">'+sec.items.map(card).join('')+'</div>').join('');
-    status.textContent=sections.reduce((n,x)=>n+x.items.length,0)+' informations vérifiées';
-  }
-  if(refresh)refresh.addEventListener('click',render);
-  render();
-})();
-</script>
+
 
 <script>
 /* IBASE — un groupe différent est mis à la une chaque jour (heure de Paris). */

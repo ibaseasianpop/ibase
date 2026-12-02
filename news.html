@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Actualités — IBASE Asian Pop</title>
+  <meta name="description" content="Les actualités et sorties annoncées de la pop asiatique, avec les liens vers les sources officielles sur IBASE Asian Pop.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ibaseasianpop.github.io/ibase/news.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IBASE">
+  <meta property="og:title" content="Actualités — IBASE Asian Pop">
+  <meta property="og:description" content="Les actualités et sorties annoncées de la pop asiatique, avec les liens vers les sources officielles.">
+  <meta property="og:url" content="https://ibaseasianpop.github.io/ibase/news.html">
+  <meta property="og:image" content="https://ibaseasianpop.github.io/ibase/assets/ibase-logo.png">
+  <meta name="theme-color" content="#ff69a8">
+  <link rel="icon" type="image/png" sizes="736x736" href="assets/ibase-logo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/pwa-icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="assets/pwa.css">
+  <script defer src="assets/pwa-client.js"></script>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    :root{--pink:#ff69a8;--pink-light:#ffd8e8;--green-dark:#5c9c70;--text:#252525;--muted:#777}
+    html{scroll-padding-top:env(safe-area-inset-top,0px)}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--text);min-height:100vh;background:radial-gradient(circle at 10% 5%,#ffd8e8 0,transparent 30%),radial-gradient(circle at 95% 20%,#ccefd6 0,transparent 30%),linear-gradient(135deg,#fff9fc,#f5fff8)}
+    header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:calc(18px + env(safe-area-inset-top,0px)) 6% 18px;background:rgba(255,255,255,.72);backdrop-filter:blur(20px);border-bottom:1px solid white}
+    .logo{color:var(--pink);font-size:28px;font-weight:900;letter-spacing:-1px;white-space:nowrap;text-decoration:none}
+    .logo span{color:var(--green-dark)}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+    nav a{color:var(--text);text-decoration:none;font-size:14px;font-weight:700}
+    nav a:hover,nav a[aria-current="page"]{color:var(--pink)}
+    main{width:100%}
+    #dailyNews{width:min(1120px,90%);margin:44px auto 90px;padding-top:10px}
+    .section-heading{margin-bottom:28px}
+    .section-heading h1{font-size:clamp(30px,5vw,48px);letter-spacing:-2px}
+    .section-heading p{color:var(--muted);margin-top:8px;line-height:1.5}
+    .news-eyebrow{display:inline-block;margin-bottom:9px;color:var(--green-dark);font-size:11px;font-weight:900;letter-spacing:2px}
+    .news-toolbar{display:flex;align-items:center;gap:9px;margin:0 0 25px;padding:10px 14px;border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.48);color:var(--muted);font-size:12px}
+    .news-live-dot{width:8px;height:8px;flex:none;border-radius:50%;background:#48b878;box-shadow:0 0 0 4px rgba(72,184,120,.12)}
+    .news-timezone{margin-left:auto;color:#999;font-size:11px}
+    .news-group-title{margin:30px 4px 5px;font-size:21px}
+    .news-group-note{margin:0 4px 12px;font-size:13px;line-height:1.5;color:#777}
+    .news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+    .news-card{display:flex;flex-direction:column;min-width:0;padding:20px;border:1px solid rgba(255,255,255,.95);border-radius:23px;background:rgba(255,255,255,.72);backdrop-filter:blur(18px);box-shadow:0 12px 32px rgba(0,0,0,.045);text-decoration:none;color:var(--text);transition:transform .2s,box-shadow .2s}
+    .news-card:hover{transform:translateY(-3px);box-shadow:0 17px 38px rgba(255,105,168,.12)}
+    .news-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+    .news-category{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pink-light);color:#b5316d;font-size:10px;font-weight:900;letter-spacing:.6px;text-transform:uppercase}
+    .news-card h3{margin:0 0 9px;font-size:17px;line-height:1.35;overflow-wrap:anywhere}
+    .news-card p{margin:0 0 15px;color:#68616a;font-size:13px;line-height:1.55}
+    .news-card-bottom{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:11px;border-top:1px solid rgba(0,0,0,.06);color:var(--muted);font-size:11px}
+    .news-source-link{display:inline-block;margin-top:12px;color:var(--pink);font-size:12px;font-weight:900;text-decoration:none}
+    .news-source-link:hover{text-decoration:underline}
+    .news-source-note{margin-top:18px;color:#999;font-size:11px;line-height:1.5}
+    footer{width:min(1120px,90%);margin:0 auto;padding:24px 0 38px;border-top:1px solid rgba(255,255,255,.85);color:var(--muted);font-size:12px}
+    footer a{color:#b5316d;font-weight:700;text-decoration:none}
+    @media(max-width:750px){header{gap:10px;align-items:flex-start;flex-direction:column}nav{justify-content:flex-start;gap:10px 16px}.news-grid{grid-template-columns:1fr}.news-card{padding:17px}.news-card h3{font-size:16px}#dailyNews{margin-top:30px}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" aria-label="IBASE Asian Pop, accueil">✦ <span>IBASE</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="index.html#groups">Groupes</a>
+      <a href="news.html" aria-current="page">Actualités</a>
+    </nav>
+  </header>
+  <main>
+    <section id="dailyNews" aria-labelledby="newsTitle">
+      <div class="section-heading">
+        <span class="news-eyebrow">IBASE · ACTUALITÉS ASIAN POP</span>
+        <h1 id="newsTitle">Actualités</h1>
+        <p>Les actualités et sorties annoncées, avec leurs sources officielles.</p>
+      </div>
+      <div class="news-toolbar">
+        <span class="news-live-dot" aria-hidden="true"></span>
+        <span>7 informations vérifiées · mise à jour du 2 décembre 2026</span>
+        <span class="news-timezone">Sources officielles</span>
+      </div>
+
+      <h2 class="news-group-title">Streaming · rétrospectives 2026</h2>
+      <p class="news-group-note">Annonces vérifiées auprès des salles de presse officielles de Spotify et Apple Music.</p>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">Spotify · 2 décembre 2026</span></div>
+          <h3>Spotify Wrapped 2026 est disponible</h3>
+          <p>Spotify a lancé Wrapped le 2 décembre. Parmi les nouveautés : Intro Track, Listening Receipts, Audio Twin et Time Machine.</p>
+          <div class="news-card-bottom"><span>Spotify Newsroom</span></div>
+          <a class="news-source-link" href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>
+        </article>
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">Apple Music · 30 novembre 2026</span></div>
+          <h3>Apple Music Replay ’26 ajoute Replay All Time</h3>
+          <p>La rétrospective annuelle a été repensée. Replay All Time offre aux abonnés admissibles un tableau de bord de leur historique d’écoute complet, disponible toute l’année.</p>
+          <div class="news-card-bottom"><span>Apple Newsroom</span></div>
+          <a class="news-source-link" href="https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>
+        </article>
+      </div>
+
+      <h2 class="news-group-title">Sorties annoncées</h2>
+      <p class="news-group-note">Dates précises publiées par les artistes ou leurs labels; le titre reste à annoncer lorsqu’il n’est pas communiqué.</p>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">Album solo · 4 décembre</span></div>
+          <h3>Mark Lee — WINDMILL</h3>
+          <p>L’album studio solo de Mark Lee est annoncé pour le 4 décembre à 14 h, heure coréenne.</p>
+          <div class="news-card-bottom"><span>Upper Room · annonce officielle</span></div>
+          <a class="news-source-link" href="https://www.instagram.com/p/DgRdHfYoxMz/" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>
+        </article>
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">NMIXX · 9 décembre</span></div>
+          <h3>NMIXX publie N=MIXX au Japon</h3>
+          <p>Le best album japonais de débuts de NMIXX, N=MIXX, est annoncé pour le 9 décembre 2026.</p>
+          <div class="news-card-bottom"><span>JYP Japan · fiche officielle</span></div>
+          <a class="news-source-link" href="https://jypj-store.com/en/products/nm26-nmx-0006" target="_blank" rel="noopener noreferrer">Voir la fiche officielle ↗</a>
+        </article>
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">KO1KEYZ · 14 décembre</span></div>
+          <h3>KO1KEYZ — White Love</h3>
+          <p>Le single numérique White Love est annoncé pour le 14 décembre 2026.</p>
+          <div class="news-card-bottom"><span>KO1KEYZ · compte officiel</span></div>
+          <a class="news-source-link" href="https://x.com/KO1KEYZofficial/status/2124699468108841223/photo/1" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>
+        </article>
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">Collaboration · 14 décembre</span></div>
+          <h3>JEONGHAN et Ryosuke Yamada — Afterglow</h3>
+          <p>Le membre de SEVENTEEN et l’artiste japonais sortiront le single numérique Afterglow le 14 décembre.</p>
+          <div class="news-card-bottom"><span>Storm Labels · annonce officielle</span></div>
+          <a class="news-source-link" href="https://web.storm-labels.co.jp/s/st/news/detail/14667?ima=0505" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>
+        </article>
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">ZEROBASEONE · 18 janvier 2027</span></div>
+          <h3>ZEROBASEONE annonce un nouvel album</h3>
+          <p>Le groupe confirme une sortie le 18 janvier 2027; le titre de l’album et la liste des morceaux ne sont pas encore annoncés.</p>
+          <div class="news-card-bottom"><span>ZEROBASEONE · compte officiel</span></div>
+          <a class="news-source-link" href="https://x.com/ZB1_official/status/2126150257050595725/photo/1" target="_blank" rel="noopener noreferrer">Lire l’annonce officielle ↗</a>
+        </article>
+      </div>
+      <p class="news-source-note">Les dates et détails peuvent évoluer. Chaque carte renvoie à l’annonce ou à la fiche officielle correspondante.</p>
+    </section>
+  </main>
+  <footer>IBASE Asian Pop · <a href="index.html">Retour à l’accueil</a></footer>
+</body>
+</html>
