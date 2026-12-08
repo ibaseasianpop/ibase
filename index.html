@@ -8668,9 +8668,13 @@ function isFavMember(g, m) { return (FAV_MEMBERS[g.name] || []).indexOf(m.name) 
 function miniStar() { return "<span class='fav-star' title='Favori du créateur'>★</span>"; }
 const STAR_GROUP = "<div><span class='fav-pill'>★ Groupe favori du créateur</span></div>";
 const STAR_MEMBER = "<div style='text-align:center'><span class='fav-pill'>★ Bias du créateur</span></div>";
-function statusBadge(m) {
+function statusBadge(m, g) {
     if (m.status === "hiatus") return "<span class='hiatus-badge'>hiatus</span>";
-    if (m.status === "former") return "<span class='hiatus-badge' style='background:#777'>Ancien membre</span>";
+    if (m.status === "former") {
+        const gender = g && typeof genderOf === "function" ? genderOf(g, m) : null;
+        const label = gender === "f" ? "Ancienne membre" : "Ancien membre";
+        return "<span class='hiatus-badge' style='background:#777'>" + label + "</span>";
+    }
     return "";
 }
 let navOrigin = null;      /* "browser" | "search" | null : d'où on vient, pour le bouton retour */
@@ -8967,7 +8971,7 @@ function renderGroupPage(group, groupIndex) {
         return "" +
             "<div class='member-row' data-group='" + groupIndex + "' data-member='" + i + "'" + (m.color ? " style='border-left:6px solid " + m.color + "'" : "") + ">" +
                 avatar +
-                "<div><h4>" + m.name + statusBadge(m) + (isFavMember(group, m) ? miniStar() : "") + "</h4><p>" + m.role + "</p>" + (m.color ? "<p class='member-color'><span class='mc-dot' style='background:" + m.color + "'></span>Couleur : " + m.colorName + "</p>" : "") + "</div>" +
+                "<div><h4>" + m.name + statusBadge(m, group) + (isFavMember(group, m) ? miniStar() : "") + "</h4><p>" + m.role + "</p>" + (m.color ? "<p class='member-color'><span class='mc-dot' style='background:" + m.color + "'></span>Couleur : " + m.colorName + "</p>" : "") + "</div>" +
                 (showBiasVotes ? biasVoteButton(group,m) : "") +
             "</div>";
     }).join("");
@@ -9030,7 +9034,7 @@ function renderGroupGrid() {
                     "<div class='group-badge'>" + group.subcategories.join(" · ").toUpperCase() + " · " + group.category + "</div>" +
                     (group.logoImg ? "" : "<h2 style='color:white;'>" + group.name + "</h2>") +
                     "<div class='group-members-row'>" +
-                        group.members.map(function(m) { return "<span>" + m.name + statusBadge(m) + "</span>"; }).join("") +
+                        group.members.map(function(m) { return "<span>" + m.name + statusBadge(m, group) + "</span>"; }).join("") +
                     "</div>" +
                 "</div>" +
             "</article>";
@@ -9191,7 +9195,7 @@ function renderMemberPage(member, group) {
         : "<div class='member-page-photo member-page-photo-placeholder'><div class='initial-avatar-big'>" + member.name.charAt(0) + "</div></div>";
     return "" +
         "<div class='member-page" + (group && group.name === "BTS" ? " bts-theme" : "") + "'" + (ucColor ? " data-uc-color='" + ucColor + "'" : "") + ">" +
-            "<div class='member-page-hero'><h2>" + member.name + statusBadge(member) + "</h2>" + (group && isFavMember(group, member) ? STAR_MEMBER : "") + (ucColor ? "<div class='uc-frog-stage' aria-hidden='true'></div>" : "") + "</div>" +
+            "<div class='member-page-hero'><h2>" + member.name + statusBadge(member, group) + "</h2>" + (group && isFavMember(group, member) ? STAR_MEMBER : "") + (ucColor ? "<div class='uc-frog-stage' aria-hidden='true'></div>" : "") + "</div>" +
             photoBlock +
             storyBlock(member, group) +
             (group && group.name === "ASTRO" && member && member.name === "Moonbin"
@@ -10605,7 +10609,7 @@ document.head.appendChild(style);
         (group.logoImg?"<div class='hero-logo-badge'"+(group.logoBg?" style='background:"+group.logoBg+"'":"")+"><img src='"+group.logoImg+"' alt='"+esc(group.name)+" logo'></div>":"")+
         "<div class='group-content'><div class='group-badge'>"+group.subcategories.join(" · ").toUpperCase()+" · "+group.category+"</div>"+
         (group.logoImg?"":"<h2 style='color:white'>"+esc(group.name)+"</h2>")+
-        "<div class='group-members-row'>"+group.members.map(function(m){return "<span>"+esc(m.name)+(typeof statusBadge==="function"?statusBadge(m):"")+"</span>";}).join("")+"</div></div></article>";
+        "<div class='group-members-row'>"+group.members.map(function(m){return "<span>"+esc(m.name)+(typeof statusBadge==="function"?statusBadge(m, group):"")+"</span>";}).join("")+"</div></div></article>";
     }).join("");
   };
   window.renderGroupGrid();
