@@ -1353,6 +1353,21 @@ footer {
 .xlov-switch:focus-visible{outline:3px solid var(--pink,#ff69a8);outline-offset:3px}
 .xlov-toggle-cap{min-width:0;font-size:13px;line-height:1.4;color:#444}
 .xlov-toggle-cap b{display:block;font-size:14px;color:var(--text,#252525);margin-bottom:2px}
+
+/* FUCK HYBE easter egg */
+.fh-secret{display:inline-block;width:14px;height:14px;margin-left:8px;border:none;border-radius:50%;background:#252525;opacity:.07;cursor:pointer;vertical-align:middle;padding:0;transition:opacity .2s, transform .2s}
+.fh-secret:hover,.fh-secret:focus-visible{opacity:.9;transform:scale(1.4);outline:none}
+.fh-button{display:inline-block;margin:12px 0;padding:12px 22px;border:none;border-radius:30px;background:#111;color:#ffe500;font-weight:900;letter-spacing:.5px;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.fh-button:hover{background:#2a2a2a}
+.fh-overlay{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));background:rgba(0,0,0,.88);overflow-y:auto}
+.fh-box{width:min(760px,100%);text-align:center;color:#fff}
+.fh-title{font-size:clamp(34px,9vw,72px);font-weight:900;line-height:.95;letter-spacing:-2px;color:#ffe500;text-transform:uppercase;margin:8px 0}
+.fh-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0;align-items:stretch}
+.fh-photos figure{margin:0;background:#1a1a1a;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.fh-photos img{width:100%;height:100%;min-height:0;object-fit:cover;flex:1;display:block}
+.fh-photos figcaption{padding:10px;font-weight:900;color:#ffe500;font-size:15px;letter-spacing:1px}
+.fh-close{margin-top:6px;padding:11px 26px;border:none;border-radius:30px;background:#fff;color:#111;font-weight:800;cursor:pointer}
+@media (max-width:520px){.fh-photos{grid-template-columns:1fr}}
 </style>
 
 
@@ -2295,12 +2310,13 @@ const memberPhotos = {
     mxJunseo: "assets/media/image-0454.webp",
     mxBoeun: "assets/media/image-0455.webp",
     mxSojong: "assets/media/image-0456.webp",
-    szBanner: "assets/media/image-0457.webp",
+    szBanner: "assets/media/sz-banner.webp",
     szLogo: "assets/media/image-0458.webp",
-    szKalee: "assets/media/image-0459.webp",
-    szNana: "assets/media/image-0460.webp",
+    szKalee: "assets/media/sz-kalee.webp",
+    szNana: "assets/media/sz-nana.webp",
     szKanya: "assets/media/image-0461.webp",
-    szLea: "assets/media/image-0462.webp",
+    szLea: "assets/media/sz-lea.webp",
+    szJune: "assets/media/sz-june.webp",
     lgBanner: "assets/media/image-0463.webp",
     lgLogo: "assets/media/image-0464.webp",
     lgOhyul: "assets/media/image-0465.webp",
@@ -6368,7 +6384,7 @@ const groupsData = [
         debut: "20 octobre 2023 (single digital « ICONIC »)",
         fandomName: "Bloom'z",
         origin: "France",
-        note: "Histoire : STARSEED'Z (abrégé SS'Z) est un girl group français inspiré de la K-pop, produit par Seedbox Entertainment, à Paris. Les membres ont été présentées en septembre et octobre 2023 par un single solo chacune : Kanya (« Panther », 19 septembre), Léa, Kalee (« Karma », 29 septembre) puis June (« Outlaw », 4 octobre). Le groupe débute le 20 octobre 2023 avec « ICONIC ». June quitte le groupe le 16 février 2025 pour ses études, et Nana devient la quatrième membre le 26 mai 2025. En 2026, le groupe sort « Sublime » (26 juin), un single entièrement en français. Son comeback le plus récent est « PIRANHA », un single sorti le 28 octobre 2026. Sources : KProfiles, Interlude.",
+        note: "Histoire : STARSEED'Z (abrégé SS'Z) est un girl group français inspiré de la K-pop, produit par Seedbox Entertainment, à Paris. Les membres ont été présentées en septembre et octobre 2023 par un single solo chacune : Kanya (« Panther », 19 septembre), Léa, Kalee (« Karma », 29 septembre) puis June (« Outlaw », 4 octobre). Le groupe débute le 20 octobre 2023 avec « ICONIC ». June quitte le groupe le 16 février 2025 pour ses études, et Nana devient la quatrième membre le 26 mai 2025. En 2026, le groupe sort « Sublime » (26 juin), un single entièrement en français. Son comeback le plus récent est « PIRANHA », un single sorti le 28 octobre 2026. Nouveau concept : un univers sombre, gothique et vampirique, avec maquillages rouge sang, longs ongles en griffes, crocs argentés et tenues en cuir noir cloutées, en contraste avec leurs débuts très colorés. Sources : KProfiles, Interlude.",
         bannerImg: memberPhotos.szBanner,
         logoImg: memberPhotos.szLogo,
         socials: {
@@ -6383,7 +6399,7 @@ const groupsData = [
             { name: "Nana", photo: memberPhotos.szNana, role: "Membre (quatrième membre, officialisée le 26 mai 2025)", stageName: "Nana", birthName: "Non communiqué", birthday: "6 mars 2000", zodiac: "Poissons", chineseZodiac: "Dragon", height: "166 cm (5'5\")", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "INFJ", nationality: "Française", instagram: "Non communiqué", story: "Nana est d'origine chinoise. Sélectionnée via le concours Dreamstage de la KCON Allemagne en septembre 2024, elle a dansé avec RIIZE sur « Get A Guitar » à Francfort, sous le nom Blondine. Elle a été officialisée quatrième membre de STARSEED'Z le 26 mai 2025, après le départ de June. Son artiste préféré est Jackson Wang et sa couleur préférée est le rose." },
             { name: "Kanya", photo: memberPhotos.szKanya, role: "Main Dancer, Rapper, Vocalist", stageName: "Kanya", birthName: "Kanya Marie Kurniasari Dechezleprêtre", birthday: "21 juin 2003", zodiac: "Cancer", chineseZodiac: "Chèvre", height: "158 cm (5'2\")", weight: "43 kg", bloodType: "Non communiqué", mbti: "INFJ", nationality: "Française", instagram: "Non communiqué", story: "Kanya est née en Île-de-France et est d'origine indonésienne. Danseuse principale, elle est crew dancer depuis plus de 5 ans. Elle a été la première membre dévoilée, avec son single solo « Panther » le 19 septembre 2023." },
             { name: "Léa", photo: memberPhotos.szLea, role: "Main Vocalist, Maknae", stageName: "Léa", birthName: "Léa Tchéou", birthday: "6 décembre 2006", zodiac: "Sagittaire", chineseZodiac: "Chien", height: "157 cm (5'2\")", weight: "42 kg", bloodType: "Non communiqué", mbti: "ISTJ", nationality: "Française", instagram: "Non communiqué", story: "Léa, née en Île-de-France, est la cadette et la chanteuse principale. Elle est d'origine chinoise, très bonne élève, et a étudié au Conservatoire du 5e arrondissement de Paris (Gabriel Fauré). Son groupe préféré est TWICE, et elle est très souple : elle fait facilement le grand écart." },
-            { name: "June", status: "former", role: "Lead Vocalist (ancienne membre : a quitté STARSEED'Z le 16 février 2025 pour se concentrer sur ses études)", stageName: "June", birthName: "Lyna Julie Guyen", birthday: "16 novembre 2006", zodiac: "Scorpion", chineseZodiac: "Chien", height: "164 cm (5'3\")", weight: "45 kg", bloodType: "B", mbti: "ISFP", nationality: "Française", instagram: "Non communiqué", story: "June est d'origine thaïlandaise et vietnamienne par son père, guadeloupéenne et italienne par sa mère. Dévoilée comme quatrième membre avec son single solo « Outlaw » le 4 octobre 2023, elle a quitté le groupe le 16 février 2025 pour se concentrer sur ses études. À 15 ans, elle avait fondé et dirigé son propre crew de danse, Saphir Crew." }
+            { name: "June", status: "former", photo: memberPhotos.szJune, role: "Lead Vocalist (ancienne membre : a quitté STARSEED'Z le 16 février 2025 pour se concentrer sur ses études)", stageName: "June", birthName: "Lyna Julie Guyen", birthday: "16 novembre 2006", zodiac: "Scorpion", chineseZodiac: "Chien", height: "164 cm (5'3\")", weight: "45 kg", bloodType: "B", mbti: "ISFP", nationality: "Française", instagram: "Non communiqué", story: "June est d'origine thaïlandaise et vietnamienne par son père, guadeloupéenne et italienne par sa mère. Dévoilée comme quatrième membre avec son single solo « Outlaw » le 4 octobre 2023, elle a quitté le groupe le 16 février 2025 pour se concentrer sur ses études. À 15 ans, elle avait fondé et dirigé son propre crew de danse, Saphir Crew." }
         ],
         anchor: "#groups"
     },
@@ -8947,6 +8963,42 @@ function sortedMemberEntries(group){
   return group.members.map((m,i)=>({m:m,i:i})).sort((a,b)=>biasScore(group,b.m)-biasScore(group,a.m)||a.i-b.i);
 }
 
+const EMB_HYBE_LABELS = "assets/media/hybe-labels.webp";
+const EMB_HYBE_ADOR = "assets/media/hybe-ador.jpg";
+/* FUCK HYBE : bouton caché dans les groupes HYBE, visible sur NewJeans / Hanni / Minji */
+function isHybeGroup(g) {
+    return !!g && /HYBE|ADOR|PLEDIS|BIGHIT|BIG HIT|BELIFT|BE:LIFT|KOZ Entertainment|SOURCE MUSIC/i.test(g.agency || "");
+}
+function fhSecretBtn(g) {
+    return isHybeGroup(g) ? "<button type='button' class='fh-secret' data-fh='open' aria-label='Bouton caché' title='…'></button>" : "";
+}
+function fhVisibleBtn() {
+    return "<div><button type='button' class='fh-button' data-fh='open'>🔥 FUCK HYBE</button></div>";
+}
+function openFuckHybe() {
+    if (document.querySelector(".fh-overlay")) return;
+    const o = document.createElement("div");
+    o.className = "fh-overlay";
+    o.innerHTML = "<div class='fh-box'>" +
+        "<div class='fh-title'>FUCK HYBE</div>" +
+        "<div class='fh-photos'>" +
+            "<figure><img src='" + EMB_HYBE_LABELS + "' alt='HYBE Labels'><figcaption>FUCK HYBE</figcaption></figure>" +
+            "<figure><img src='" + EMB_HYBE_ADOR + "' alt='HYBE / ADOR'><figcaption>FUCK HYBE</figcaption></figure>" +
+        "</div>" +
+        "<button type='button' class='fh-close' data-fh='close'>Fermer</button></div>";
+    document.body.appendChild(o);
+}
+function closeFuckHybe() {
+    const o = document.querySelector(".fh-overlay");
+    if (o) o.remove();
+}
+document.addEventListener("click", function(e) {
+    const t = e.target.closest && e.target.closest("[data-fh]");
+    if (t) { e.preventDefault(); e.stopPropagation(); t.dataset.fh === "close" ? closeFuckHybe() : openFuckHybe(); return; }
+    if (e.target.classList && e.target.classList.contains("fh-overlay")) closeFuckHybe();
+}, true);
+document.addEventListener("keydown", function(e) { if (e.key === "Escape") closeFuckHybe(); });
+
 function renderGroupPage(group, groupIndex) {
     if (group.name === "BTS") scheduleBtsIntro();
     if (group.name === "Stray Kids") scheduleSkzIntro();
@@ -8983,7 +9035,8 @@ function renderGroupPage(group, groupIndex) {
                 (group.logoImg ? "<div class='hero-logo-badge'" + (group.logoBg ? " style='background:" + group.logoBg + "'" : "") + "><img src='" + group.logoImg + "' alt='" + group.name + " logo'></div>" : "") +
             "</div>" +
             "<div class='profile-body'>" +
-                "<h2 class='profile-title'>" + group.name + "</h2>" +
+                "<h2 class='profile-title'>" + group.name + fhSecretBtn(group) + "</h2>" +
+                (group.name === "NewJeans" ? fhVisibleBtn() : "") +
                 (group.name === "BTS" ? btsSymbolsRow() : "") +
                 (isFavGroup(group) ? STAR_GROUP : "") +
                 "<div class='badge-row'>" + badges + "</div>" +
@@ -9196,6 +9249,7 @@ function renderMemberPage(member, group) {
     return "" +
         "<div class='member-page" + (group && group.name === "BTS" ? " bts-theme" : "") + "'" + (ucColor ? " data-uc-color='" + ucColor + "'" : "") + ">" +
             "<div class='member-page-hero'><h2>" + member.name + statusBadge(member, group) + "</h2>" + (group && isFavMember(group, member) ? STAR_MEMBER : "") + (ucColor ? "<div class='uc-frog-stage' aria-hidden='true'></div>" : "") + "</div>" +
+            (group && group.name === "NewJeans" && (member.name === "Hanni" || member.name === "Minji") ? fhVisibleBtn() : "") +
             photoBlock +
             storyBlock(member, group) +
             (group && group.name === "ASTRO" && member && member.name === "Moonbin"
