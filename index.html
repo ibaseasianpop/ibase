@@ -16,6 +16,7 @@
 <meta property="og:description" content="IBASE Asian Pop : découvre les groupes K-pop, J-pop, C-pop et T-pop, leurs membres, leurs profils et leurs actualités.">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="canonical" href="https://ibaseasianpop.github.io/ibase/">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://ibaseasianpop.github.io/ibase/">
 <meta property="og:image" content="https://ibaseasianpop.github.io/ibase/assets/ibase-logo.png">
@@ -1451,6 +1452,7 @@ footer {
 </head>
 
 <body>
+<noscript><p>IBASE — Asian Pop Database : <a href="groupes/">liste de tous les groupes et artistes K-pop, J-pop, C-pop et T-pop</a>.</p></noscript>
 
 <header>
     <div class="logo">✦ <span>IBASE</span></div>
@@ -1949,7 +1951,7 @@ const memberPhotos = {
     kiismetPunch: "assets/media/image-0085.webp",
     kiismetAmi: "assets/media/image-0086.webp",
     kiismetPraewpim: "assets/media/image-0087.webp",
-    jisoo: "https://i.ytimg.com/vi/Pksr9T8m_aA/maxresdefault.jpg",
+    jisoo: "assets/media/jisoo-mv.jpg",
     jennie: "assets/media/image-0088.webp",
     rose: "assets/media/image-0089.webp",
     lisa: "assets/media/image-0090.webp",
@@ -2417,7 +2419,14 @@ const memberPhotos = {
     aoRiko: "assets/media/image-0551.webp",
     aoSuri: "assets/media/image-0552.webp",
     aoHikaru: "assets/media/image-0553.webp",
-    aoTsumiki: "assets/media/image-0554.webp"
+    aoTsumiki: "assets/media/image-0554.webp",
+    artmsBanner: "assets/media/artms-banner.jpg",
+    artmsLogo: "assets/media/artms-logo.jpg",
+    artmsHeeJin: "assets/media/artms-heejin.jpg",
+    artmsKimLip: "assets/media/artms-kimlip.jpg",
+    artmsJinSoul: "assets/media/artms-jinsoul.jpg",
+    artmsChoerry: "assets/media/artms-choerry.jpg",
+    milliPhoto: "assets/media/milli-photo.jpg"
 };
 
 const groupsData = [
@@ -2929,94 +2938,41 @@ const groupsData = [
         anchor: "#groups"
     },
     {
-        name: "THX",
-        category: "T-POP",
-        subcategories: ["Girl Groups"],
-        agency: "E29 Music Identities",
-        debut: "2025 (single \"Horizon Love\")",
-        fandomName: "THANKIE",
-        origin: "Thaïlande",
-        bannerImg: "assets/media/image-0565.webp",
-        logoImg: "assets/media/image-0566.webp",
-        socials: {
-            "Instagram": "@thxofficial_",
-            "X": "@thxofficial_",
-            "TikTok": "@thxofficial_",
-            "Facebook": "thxofficial"
+            name: "MILLI",
+            category: "T-POP",
+            subcategories: ["Female Soloists"],
+            agency: "YUPP! (label thaïlandais de rap) ; collabore avec 88rising",
+            debut: "13 février 2020 avec le single « Phak Kon » (พักก่อน)",
+            fandomName: "Non communiqué",
+            origin: "Thaïlande (Bangkok)",
+            bannerImg: memberPhotos.milliPhoto,
+            logoImg: memberPhotos.milliPhoto,
+            socials: {
+                "Instagram": "@phuckitol",
+                "X": "@millimdk",
+                "TikTok": "@milliyormlenlaew"
+            },
+            note: "Histoire : MILLI se fait connaître en 2019 dans l'émission The Rapper 2 en Thaïlande, puis signe chez le label de rap YUPP! dont elle devient la première artiste féminine. Son premier single « Phak Kon » sort en février 2020. Son premier album, « BABB BUM BUM », sort fin 2022. Le 17 avril 2022, elle devient la première artiste solo thaïlandaise à se produire au festival Coachella, avec 88rising, et elle figure la même année dans la liste BBC 100 Women. En 2024, elle remporte le prix du meilleur nouvel artiste international aux MTV VMAs. Source : Wikipedia, KBizoom, WME.",
+            members: [
+                {
+                    name: "MILLI",
+                    role: "Rappeuse, chanteuse, autrice-compositrice",
+                    photo: memberPhotos.milliPhoto,
+                    stageName: "MILLI (มิลลิ)",
+                    birthName: "Danupha Khanatheerakul (ดนุภา คณาธีรกุล)",
+                    birthday: "13 novembre 2002",
+                    zodiac: "Scorpion",
+                    chineseZodiac: "Cheval",
+                    height: "158 cm",
+                    weight: "Non communiqué",
+                    bloodType: "A",
+                    mbti: "Non communiqué",
+                    nationality: "Thaïlandaise",
+                    instagram: "@phuckitol"
+                }
+            ],
+            anchor: "#groups"
         },
-        note: "THX comptait à l'origine 8 membres (Bambam, Puttjung, Barrie, Fresh, Tata, Cindy, Cheer, Ray). Barrie, Fresh et Puttjung ont quitté le groupe en décembre 2025, puis Ray en mars 2026 : la formation actuelle compte 4 membres.",
-        members: [
-            {
-                name: "Bambam",
-                role: "Leader",
-                photo: memberPhotos.bambamthx,
-                stageName: "Bambam (แบมแบม)",
-                birthName: "Butree Kaljaruek (บุตรี กัลย์จารึก)",
-                birthday: "26 août 2003",
-                zodiac: "Vierge",
-                chineseZodiac: "Chèvre",
-                height: "168 cm",
-                weight: "Non communiqué",
-                bloodType: "Non communiqué",
-                mbti: "ISFP",
-                nationality: "Thaïlandaise",
-                instagram: "@bam_kaljaruek"
-            },
-            {
-                name: "Tata",
-                role: "Membre, actrice sous le label",
-                photo: memberPhotos.tata,
-                stageName: "Tata (ตาต้า)",
-                birthName: "Punnawan Leelarburanatanakul (ปุณณวรรณ ลีลาบูรณธนกูร)",
-                birthday: "11 octobre 2005",
-                zodiac: "Balance",
-                chineseZodiac: "Coq",
-                height: "168 cm",
-                weight: "Non communiqué",
-                bloodType: "Non communiqué",
-                mbti: "ESFJ",
-                nationality: "Thaïlandaise",
-                instagram: "@thxofficial_"
-            },
-            {
-                name: "Cheer",
-                role: "Membre THX",
-                photo: memberPhotos.cheer,
-                stageName: "Cheer (เชียร์)",
-                birthName: "Jiyapat Tantikittichaikul (จิญาพัฒน์ ตันติกิตติชัยกุล)",
-                birthday: "9 novembre 2007",
-                zodiac: "Scorpion",
-                chineseZodiac: "Cochon",
-                height: "171 cm",
-                weight: "Non communiqué",
-                bloodType: "Non communiqué",
-                mbti: "ENFP",
-                nationality: "Thaïlandaise",
-                instagram: "@thxofficial_"
-            },
-            {
-                name: "Cindy",
-                role: "Membre THX",
-                photo: memberPhotos.cindy,
-                stageName: "Cindy (ซินดี้)",
-                birthName: "Cindy Schmid (ซินดี ชมิด)",
-                birthday: "16 mars 2007",
-                zodiac: "Poissons",
-                chineseZodiac: "Cochon",
-                height: "165 cm",
-                weight: "Non communiqué",
-                bloodType: "Non communiqué",
-                mbti: "INTP",
-                nationality: "Thaïlando-allemande",
-                instagram: "@thxofficial_"
-            },
-            { name: "Barrie", status: "former", role: "Ancienne membre (a quitté THX en décembre 2025)", photo: memberPhotos.thxBarrie, stageName: "Barrie (แบร์รี่)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Thaïlandaise", instagram: "Non communiqué" },
-            { name: "Fresh", status: "former", role: "Ancienne membre (a quitté THX en décembre 2025)", photo: memberPhotos.thxFresh, stageName: "Fresh (เฟรช)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Thaïlandaise", instagram: "Non communiqué" },
-            { name: "Puttjung", status: "former", role: "Ancienne membre (a quitté THX en décembre 2025)", photo: memberPhotos.thxPuttjung, stageName: "Puttjung (พุทจุง)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Thaïlandaise", instagram: "Non communiqué" },
-            { name: "Ray", status: "former", role: "Ancienne membre (a quitté THX en mars 2026)", photo: memberPhotos.thxRay, stageName: "Ray (เรย์)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Thaïlandaise", instagram: "Non communiqué" }
-        ],
-        anchor: "#groups"
-    },
     {
         name: "ALTERS",
         category: "T-POP",
@@ -4410,6 +4366,105 @@ const groupsData = [
         ],
         anchor: "#groups"
     },
+    {
+            name: "ARTMS",
+            category: "K-POP",
+            subcategories: ["Girl Groups"],
+            agency: "MODHAUS",
+            debut: "31 mai 2024 (album « Dall », single « Virtual Angel »)",
+            fandomName: "OURII",
+            origin: "Corée du Sud",
+            bannerImg: memberPhotos.artmsBanner,
+            logoImg: memberPhotos.artmsLogo,
+            socials: {
+                "Instagram": "@official_artms",
+                "X": "@official_artms"
+            },
+            note: "Histoire : ARTMS (prononcé « Artemis ») est un groupe de 5 membres de MODHAUS, formé par d'anciennes membres de LOONA : HeeJin, HaSeul, Kim Lip, JinSoul et Choerry. Après la fin de leurs contrats avec BlockBerry Creative en 2023, elles signent chez MODHAUS et sortent des projets solo et en sous-unité (ODD EYE CIRCLE) avant leurs débuts officiels avec l'album « Dall » et le single « Virtual Angel » en 2024. Elles sortent ensuite « Icarus », puis l'album « Hyper-Ego » le 7 août 2026 avec le titre « Born Stunner ». Source : NME, Khan, Edaily, Wikipedia.",
+            members: [
+                {
+                    name: "HeeJin",
+                    role: "Membre",
+                    photo: memberPhotos.artmsHeeJin,
+                    stageName: "HeeJin (희진)",
+                    birthName: "Jeon Hee-jin (전희진)",
+                    birthday: "19 octobre 2000",
+                    zodiac: "Balance",
+                    chineseZodiac: "Dragon",
+                    height: "Non communiqué",
+                    weight: "Non communiqué",
+                    bloodType: "Non communiqué",
+                    mbti: "Non communiqué",
+                    nationality: "Coréenne",
+                    instagram: "Non communiqué"
+                },
+                {
+                    name: "HaSeul",
+                    role: "Membre",
+                    photo: "",
+                    stageName: "HaSeul (하슬)",
+                    birthName: "Jo Ha-seul (조하슬)",
+                    birthday: "18 août 1997",
+                    zodiac: "Lion",
+                    chineseZodiac: "Buffle",
+                    height: "Non communiqué",
+                    weight: "Non communiqué",
+                    bloodType: "Non communiqué",
+                    mbti: "Non communiqué",
+                    nationality: "Coréenne",
+                    instagram: "Non communiqué"
+                },
+                {
+                    name: "Kim Lip",
+                    role: "Membre",
+                    photo: memberPhotos.artmsKimLip,
+                    stageName: "Kim Lip (김립)",
+                    birthName: "Kim Jung-eun (김정은)",
+                    birthday: "10 février 1999",
+                    zodiac: "Verseau",
+                    chineseZodiac: "Cochon",
+                    height: "Non communiqué",
+                    weight: "Non communiqué",
+                    bloodType: "Non communiqué",
+                    mbti: "Non communiqué",
+                    nationality: "Coréenne",
+                    instagram: "Non communiqué"
+                },
+                {
+                    name: "JinSoul",
+                    role: "Membre",
+                    photo: memberPhotos.artmsJinSoul,
+                    stageName: "JinSoul (진솔)",
+                    birthName: "Jung Jin-sol (정진솔)",
+                    birthday: "13 juin 1997",
+                    zodiac: "Gémeaux",
+                    chineseZodiac: "Buffle",
+                    height: "Non communiqué",
+                    weight: "Non communiqué",
+                    bloodType: "Non communiqué",
+                    mbti: "Non communiqué",
+                    nationality: "Coréenne",
+                    instagram: "Non communiqué"
+                },
+                {
+                    name: "Choerry",
+                    role: "Membre",
+                    photo: memberPhotos.artmsChoerry,
+                    stageName: "Choerry (최리)",
+                    birthName: "Choi Ye-rim (최예림)",
+                    birthday: "4 juin 2001",
+                    zodiac: "Gémeaux",
+                    chineseZodiac: "Serpent",
+                    height: "Non communiqué",
+                    weight: "Non communiqué",
+                    bloodType: "Non communiqué",
+                    mbti: "Non communiqué",
+                    nationality: "Coréenne",
+                    instagram: "Non communiqué"
+                }
+            ],
+            anchor: "#groups"
+        },
     {
         name: "YENA",
         category: "K-POP",
@@ -8082,7 +8137,7 @@ const groupsData = [
 ];
 
 
-const groupMvLinks = {"Jungkook":"https://youtu.be/QU9c0053UAU?si=PeQhp_RCPAWGqaT9","Jimin":"https://youtu.be/UaywgAqcLxI?si=EaWHQ9y8L8XPIJdO","Agust D":"https://youtu.be/uVD-YgzDzyY?si=avIDN6Q6FJ8fScS7","J-Hope":"https://youtu.be/q9leDzlNEaY?si=Eayt8ocFcTBGRXY9","Jisoo":"https://youtu.be/Pksr9T8m_aA?si=Tj5V5Y7HUqBZzVXK","DAYCHILD":"https://youtu.be/uUi5nN17uw8?si=mfd2FUoBJl5qItsP","CRAVITY":"https://youtu.be/f_aCSvutjwA?si=rahg7udtkn-2vXbY","82MAJOR":"https://youtu.be/cp77ALn_JgY?si=sXBPwT5AJ7q8Isqo","Candy Shop":"https://youtu.be/mS_ol5Wa8Ac?si=YoFOkXCUkvdr41sB","ifeye":"https://youtu.be/e-bwzm8-xnU?si=HdDQmnvtUtlAtigN","BBGIRLS":"https://youtu.be/ZWzO50OCbqs?si=ww06nFevhEmEJZEr","ONE PACT":"https://youtu.be/6wVlx7h6Cfw?si=QsXEagpvkV-hUk6D","dodree":"https://youtu.be/fhISxJD9oZc?si=O_v6QbOqewBnjp67","LYKN":"https://youtu.be/J98lNjsgUvA?si=VmFV-uMeVqnV4QaX","GHOST9":"https://youtu.be/BcjqEySCNfk?si=W5qviopL_bEKeaw_","EXO":"https://youtu.be/BWfKkqo1Mk8?si=SRTfGgLVFAGg5ygZ","Epik High":"https://youtu.be/pTziJ4RaYnk","QWER":"https://youtu.be/91YrsgWQcEo?si=3oOMVE55xUHNb0-z","UDTT":"https://youtu.be/6WvnYSV13w0?si=gbfZyjEwnT0D3u7o","SHINee":"https://youtu.be/1XFEtAx5i7E?si=xpw9QVtPbVu14y7e","YOUNG POSSE":"https://youtu.be/J997YfFCw2I?si=62rTr5xIEuUqjTnV","HEART OF WOMAN":"https://youtu.be/h9iE_o_Jgjo?si=IRi3r3xHsZendLOi","KEYVEATZ":"https://youtu.be/OMh2z5WZHDY?si=McgI4sYmXY-7H0PC","JUSTB":"https://youtu.be/WOHLMwJhM6Y?si=YTY3BcCz84AXZND9","A I W E O":"https://youtu.be/olN3Sfqkblk?si=YtQ8hQ9F4mjrdQnF","STAYC":"https://youtu.be/HgewvBTOJwU?si=4RMT9lggZXnpsx__","RIIZE":"https://youtu.be/HDGCTtuW-Yo?si=ohmUylVYTXIlGK1s","CLOSE YOUR EYES":"https://youtu.be/LNs7GtZR_sk?si=G0DtpORhulY_tZVZ","H1-KEY":"https://youtu.be/sBx08M4cDME?si=LMDlmNDIv8sbicNm","BADVILLAIN":"https://youtu.be/s-KjDJFOh5s?si=J0CXbzho7WBZqfBO","Red Velvet":"https://youtu.be/NZP153MUpHY?si=JS8a2JAd1nWk8es5","BLACKPINK":"https://youtu.be/2GJfWMYCWY0?si=NW-SZefEuVUjp28B","XLOV":"https://youtu.be/ae9Xvl-eln8?si=uScUiQ3NcN8G_ELC","BTS":"https://youtu.be/eJXL4-4m5nY?si=e-FHd6TJzCH1Nz6d","LE SSERAFIM":"https://youtu.be/Y1Lah0BM0KQ?si=omG0UsFyaiNvMPU9","ALLDAY PROJECT":"https://youtu.be/lQ-w9M447w0?si=qMQG77_4n0ug7yfa","THX":"https://youtu.be/YWTSEyvCQqs?si=7jPOOgA9LuXNW5FU","TUIDE":"https://youtu.be/46h0LvDHgIs?si=O1qI4MFRJcs8cwa7","KiiiKiii":"https://youtu.be/UsbRoaH6y-Q?si=D9Jz02hsU7-A74H7","KATSEYE":"https://youtu.be/bRrjcdad2Zg?si=aEBFoTRPYe-1kibn","UNCHILD":"https://youtu.be/zPkhs5qxpnU?si=yYwY7PYku2JQy-av","NAMP":"https://youtu.be/IWPPgyRpDrM?si=ZsaqwpuO4sMYJOLl","XG":"https://youtu.be/--rTmGtUFhI?si=TXqLKA7KN4Rp_9T7","NewJeans":"https://youtu.be/ZncbtRo7RXs?si=k5olSTnZHg8__MXe","ATEEZ":"https://youtu.be/iqQWCYMlMw0?si=z5S5qmGD978XA4G7","NewKin":"https://youtu.be/nJk3H8rP4AQ?si=2sMp5IpsD2ciq1cu","F5VE":"https://youtu.be/WL8OwB0ElJg?si=k1Tj-3gXzlsOqJml","ILLIT":"https://youtu.be/V2V9-9VhYJo?si=gJZjhPzEHYPHF7yC","Stray Kids":"https://youtu.be/6CqeGHXXioU?si=2Rt13OFbZ690jlGi","BABYMONSTER":"https://youtu.be/oC6brLXQe4I?si=sghsDFap9BcqzkpJ","ALD1":"https://youtu.be/BM_8ArZiD7k?si=E9TEExjh5CfXFtt4","CORTIS":"https://youtu.be/OhdvNHmJDsw?si=N_qKfSQ53psNIz9e","AILEE BAND":"https://youtu.be/lClBwpZeKVc?si=M431s-7oUgBYyZdM","i-dle":"https://youtu.be/FFjDEkZg-54?si=-iYroMacywsgEEUZ","BIGBANG":"https://youtu.be/L8ZnXgbyUuc?si=MPifIJBK_DZ9vRtm","AWU":"https://youtu.be/yp31e0FnLFI?si=M9EdgKvQAWjng6ri","KickFlip":"https://youtu.be/0aITySxhz9g?si=IZM25Z95My0CCrWr","CrazAngel":"https://youtu.be/rGU536S2Iq4?si=T82LuF0bVM-XO_ib","FIFTY FIFTY":"https://youtu.be/_ShB5lqFOBs?si=Q4dbcLfVwpGmKX_Q","SEVENTEEN":"https://youtu.be/hdwGWGSfABA?si=tMA5riZUvDGt98TJ","TWICE":"https://youtu.be/eHHQaoEW30Q?si=O-cuZBdsflceaPFE","aespa":"https://youtu.be/xcFbyuzd9S8?si=_yWfQ3SuO9orp_2o","ENHYPEN":"https://youtu.be/K5SXamqxoio?si=lZzrrX64ldTwVOyZ","ITZY":"https://youtu.be/1jKnI_ib8c8?si=F9ku44Gg7qw36e8-","PLAVE":"https://youtu.be/ll-Uefui-SI?si=tMy3ps3J5LeTxUEA","NiziU":"https://youtu.be/9M4W-t8_zK8?si=OzQLxa0AcGiLyX3j","BOYNEXTDOOR":"https://youtu.be/WI4__7z_dJw?si=Q2zKb_CMbsh9svVX","MAMAMOO":"https://youtu.be/PVzSI9PpkXc?si=oMIM16d46SqY9kOA","ALICE SYNDROME":"https://youtu.be/fJ0uYSNPbes?si=Cs2CgnQqPGnHiBYq","XD:I":"https://youtu.be/0UQvGUCBq1U?si=HJWPtipTnAK2hsBH","Hearts2Hearts":"https://youtu.be/lu9GinsuyUQ?si=3nBVErvAD09fyNP7","OURBIRTHDAY":"https://youtu.be/f5W2rZ1FdBQ?si=gC5uZs8TFz8DI2dF","BigOcean":"https://youtu.be/OMlJR75d8Sg?si=fYHNKNDiYu7QB42N","KISS OF LIFE":"https://youtu.be/eTvUZymLyGY?si=iwahgtuqDaZ1UPKC","Xdinary Heroes":"https://youtu.be/10_1vuZAeP0?si=Bsa6UzzR_el92SOd","KIGURUMI":"https://youtu.be/fKh-fzvc78o?si=lSsgulxkkDttSL2f","IEOKIT":"https://youtu.be/ysOeHeIv4wQ?si=QfIDHOPzOHorhCyF","DAILY:DIRECTION":"https://youtu.be/lGCjKc0O7ec","PROJECT: MAPXY":"https://youtu.be/lL4BDR-KCqg?si=GvSIgY997odf--Ip","STARSEED'Z":"https://youtu.be/DMicdYBaMsA?si=OrszI6L-G0thdx3x","LNGSHOT":"https://youtu.be/Cu6JU-kNmOU?si=jv6iYjF3fMM2jS2x","H//PE Princess":"https://youtu.be/4MmhtCroPEI?si=dUcemsQKhK-vnQVo","AtHeart":"https://youtu.be/9sqgpi74u7w?si=MY8_6I3x3V6JIPRI","tripleS":"https://youtu.be/uqJ6GDJSyfY?si=qUwLFwHFvTBjqKDs","THE BOYZ":"https://youtu.be/TCObtCLI35M","DAY6":"https://youtu.be/W9SBhNLTDVw?si=Hzsv6OletoYq6_oK","IVE":"https://youtu.be/Q9DcCRjkf1Y?si=vT1Ia--ofda9blti","Kiismet":"https://youtu.be/o2ddt3lhUC0?si=JtwAXcH3O6Q7OKp6","A2O LITE":"https://youtu.be/D968qfUZMUE?si=AmhsAXlsRvdEDVWJ","JASP.ER":"https://youtu.be/PWMQorLzFWc?si=XbUJeyilm42Ll2YF","BUZZ":"https://youtu.be/PjRRR94WbOE?si=AkVVmXOfMBYL-FAy","CODE ZiGU":"https://youtu.be/9YGmJm8fgcI?si=Y6b6mgF7JwRJcNTy","S2IT":"https://youtu.be/j8ijO7DiuK4?si=HZcM7d0HZzVCZodY","eyed":"https://youtu.be/JmgAuTJ0YwE?si=zAtDYn1Ale423Nb_","Xikers":"https://youtu.be/TU-yT_uMTic?si=vyGWQvNkftfxmy1z","TWS":"https://youtu.be/d1rWv8VeQO0?si=cQD1iBVVOAMN8RQT","Red hearts":"https://youtu.be/_P7jeSQP1fY?si=SyVEeNYnMqUa2Kvf","aSTRO /":"https://youtu.be/r9NARyvF2qY?si=JvjiYECPD7Hp7O3n","RESCENE /":"https://youtu.be/rsZwrTNklos?si=d06V3OnN_qVFMDSq","issue":"https://youtu.be/4vLAFe-TTks","JISOO":"https://youtu.be/sf02ugzPFE4?si=BUfdsABRsFpu46nG","LISA":"https://youtu.be/-5ZXrO_lYSA?si=uO3BtA5VSljgpVSD","YENA":"https://youtu.be/NOiyDlWl534?si=0eTZWWUYONZcDGxg","Jackson Wang":"https://youtu.be/KzM1arYmO4w","Jennie":"https://youtu.be/s466YCiHfKw?si=h_5CSpgEmha8JCVg","YVES":"https://youtu.be/5jvmNm73q5U?si=FeAPrJ4QSlsWH1SA","TXT":"https://youtu.be/9ieqMqYdxhg?si=-JTUbxdK7bSz33Sq","Hi-Fi Un!corn":"https://youtu.be/0u5h9aJ9j0A?si=MCx0ow_Tst0gnv0O","ODD YOUTH":"https://youtu.be/o62jpBdWeBM?si=s87p3H6saGF_EiL5","VAYONN":"https://youtu.be/pfmGAlGfQ0Y?si=4_5iqpu-OVg8S5qo"};
+const groupMvLinks = {"Jungkook":"https://youtu.be/QU9c0053UAU?si=PeQhp_RCPAWGqaT9","Jimin":"https://youtu.be/UaywgAqcLxI?si=EaWHQ9y8L8XPIJdO","Agust D":"https://youtu.be/uVD-YgzDzyY?si=avIDN6Q6FJ8fScS7","J-Hope":"https://youtu.be/q9leDzlNEaY?si=Eayt8ocFcTBGRXY9","Jisoo":"https://youtu.be/Pksr9T8m_aA?si=Tj5V5Y7HUqBZzVXK","DAYCHILD":"https://youtu.be/uUi5nN17uw8?si=mfd2FUoBJl5qItsP","CRAVITY":"https://youtu.be/f_aCSvutjwA?si=rahg7udtkn-2vXbY","82MAJOR":"https://youtu.be/cp77ALn_JgY?si=sXBPwT5AJ7q8Isqo","Candy Shop":"https://youtu.be/mS_ol5Wa8Ac?si=YoFOkXCUkvdr41sB","ifeye":"https://youtu.be/e-bwzm8-xnU?si=HdDQmnvtUtlAtigN","BBGIRLS":"https://youtu.be/ZWzO50OCbqs?si=ww06nFevhEmEJZEr","ONE PACT":"https://youtu.be/6wVlx7h6Cfw?si=QsXEagpvkV-hUk6D","dodree":"https://youtu.be/fhISxJD9oZc?si=O_v6QbOqewBnjp67","LYKN":"https://youtu.be/J98lNjsgUvA?si=VmFV-uMeVqnV4QaX","GHOST9":"https://youtu.be/BcjqEySCNfk?si=W5qviopL_bEKeaw_","EXO":"https://youtu.be/BWfKkqo1Mk8?si=SRTfGgLVFAGg5ygZ","Epik High":"https://youtu.be/pTziJ4RaYnk","QWER":"https://youtu.be/91YrsgWQcEo?si=3oOMVE55xUHNb0-z","UDTT":"https://youtu.be/6WvnYSV13w0?si=gbfZyjEwnT0D3u7o","SHINee":"https://youtu.be/1XFEtAx5i7E?si=xpw9QVtPbVu14y7e","YOUNG POSSE":"https://youtu.be/J997YfFCw2I?si=62rTr5xIEuUqjTnV","HEART OF WOMAN":"https://youtu.be/h9iE_o_Jgjo?si=IRi3r3xHsZendLOi","KEYVEATZ":"https://youtu.be/OMh2z5WZHDY?si=McgI4sYmXY-7H0PC","JUSTB":"https://youtu.be/WOHLMwJhM6Y?si=YTY3BcCz84AXZND9","A I W E O":"https://youtu.be/olN3Sfqkblk?si=YtQ8hQ9F4mjrdQnF","STAYC":"https://youtu.be/HgewvBTOJwU?si=4RMT9lggZXnpsx__","RIIZE":"https://youtu.be/HDGCTtuW-Yo?si=ohmUylVYTXIlGK1s","CLOSE YOUR EYES":"https://youtu.be/LNs7GtZR_sk?si=G0DtpORhulY_tZVZ","H1-KEY":"https://youtu.be/sBx08M4cDME?si=LMDlmNDIv8sbicNm","BADVILLAIN":"https://youtu.be/s-KjDJFOh5s?si=J0CXbzho7WBZqfBO","Red Velvet":"https://youtu.be/NZP153MUpHY?si=JS8a2JAd1nWk8es5","BLACKPINK":"https://youtu.be/2GJfWMYCWY0?si=NW-SZefEuVUjp28B","XLOV":"https://youtu.be/ae9Xvl-eln8?si=uScUiQ3NcN8G_ELC","BTS":"https://youtu.be/eJXL4-4m5nY?si=e-FHd6TJzCH1Nz6d","LE SSERAFIM":"https://youtu.be/Y1Lah0BM0KQ?si=omG0UsFyaiNvMPU9","ALLDAY PROJECT":"https://youtu.be/lQ-w9M447w0?si=qMQG77_4n0ug7yfa","THX":"https://youtu.be/YWTSEyvCQqs?si=7jPOOgA9LuXNW5FU","TUIDE":"https://youtu.be/46h0LvDHgIs?si=O1qI4MFRJcs8cwa7","KiiiKiii":"https://youtu.be/UsbRoaH6y-Q?si=D9Jz02hsU7-A74H7","KATSEYE":"https://youtu.be/bRrjcdad2Zg?si=aEBFoTRPYe-1kibn","UNCHILD":"https://youtu.be/zPkhs5qxpnU?si=yYwY7PYku2JQy-av","NAMP":"https://youtu.be/IWPPgyRpDrM?si=ZsaqwpuO4sMYJOLl","XG":"https://youtu.be/--rTmGtUFhI?si=TXqLKA7KN4Rp_9T7","NewJeans":"https://youtu.be/ZncbtRo7RXs?si=k5olSTnZHg8__MXe","ATEEZ":"https://youtu.be/iqQWCYMlMw0?si=z5S5qmGD978XA4G7","NewKin":"https://youtu.be/cXts-qR0EnI?si=37hQxybfqqF0uPT1","F5VE":"https://youtu.be/WL8OwB0ElJg?si=k1Tj-3gXzlsOqJml","ILLIT":"https://youtu.be/V2V9-9VhYJo?si=gJZjhPzEHYPHF7yC","Stray Kids":"https://youtu.be/6CqeGHXXioU?si=2Rt13OFbZ690jlGi","BABYMONSTER":"https://youtu.be/oC6brLXQe4I?si=sghsDFap9BcqzkpJ","ALD1":"https://youtu.be/BM_8ArZiD7k?si=E9TEExjh5CfXFtt4","CORTIS":"https://youtu.be/OhdvNHmJDsw?si=N_qKfSQ53psNIz9e","AILEE BAND":"https://youtu.be/lClBwpZeKVc?si=M431s-7oUgBYyZdM","i-dle":"https://youtu.be/FFjDEkZg-54?si=-iYroMacywsgEEUZ","BIGBANG":"https://youtu.be/L8ZnXgbyUuc?si=MPifIJBK_DZ9vRtm","AWU":"https://youtu.be/yp31e0FnLFI?si=M9EdgKvQAWjng6ri","KickFlip":"https://youtu.be/0aITySxhz9g?si=IZM25Z95My0CCrWr","CrazAngel":"https://youtu.be/rGU536S2Iq4?si=T82LuF0bVM-XO_ib","FIFTY FIFTY":"https://youtu.be/_ShB5lqFOBs?si=Q4dbcLfVwpGmKX_Q","SEVENTEEN":"https://youtu.be/hdwGWGSfABA?si=tMA5riZUvDGt98TJ","TWICE":"https://youtu.be/eHHQaoEW30Q?si=O-cuZBdsflceaPFE","aespa":"https://youtu.be/xcFbyuzd9S8?si=_yWfQ3SuO9orp_2o","ENHYPEN":"https://youtu.be/K5SXamqxoio?si=lZzrrX64ldTwVOyZ","ITZY":"https://youtu.be/1jKnI_ib8c8?si=F9ku44Gg7qw36e8-","PLAVE":"https://youtu.be/ll-Uefui-SI?si=tMy3ps3J5LeTxUEA","NiziU":"https://youtu.be/9M4W-t8_zK8?si=OzQLxa0AcGiLyX3j","BOYNEXTDOOR":"https://youtu.be/WI4__7z_dJw?si=Q2zKb_CMbsh9svVX","MAMAMOO":"https://youtu.be/PVzSI9PpkXc?si=oMIM16d46SqY9kOA","ALICE SYNDROME":"https://youtu.be/fJ0uYSNPbes?si=Cs2CgnQqPGnHiBYq","XD:I":"https://youtu.be/0UQvGUCBq1U?si=HJWPtipTnAK2hsBH","Hearts2Hearts":"https://youtu.be/lu9GinsuyUQ?si=3nBVErvAD09fyNP7","OURBIRTHDAY":"https://youtu.be/f5W2rZ1FdBQ?si=gC5uZs8TFz8DI2dF","BigOcean":"https://youtu.be/OMlJR75d8Sg?si=fYHNKNDiYu7QB42N","KISS OF LIFE":"https://youtu.be/eTvUZymLyGY?si=iwahgtuqDaZ1UPKC","Xdinary Heroes":"https://youtu.be/10_1vuZAeP0?si=Bsa6UzzR_el92SOd","KIGURUMI":"https://youtu.be/fKh-fzvc78o?si=lSsgulxkkDttSL2f","IEOKIT":"https://youtu.be/ysOeHeIv4wQ?si=QfIDHOPzOHorhCyF","DAILY:DIRECTION":"https://youtu.be/lGCjKc0O7ec","PROJECT: MAPXY":"https://youtu.be/lL4BDR-KCqg?si=GvSIgY997odf--Ip","STARSEED'Z":"https://youtu.be/DMicdYBaMsA?si=DNiof_dwkGWxNzjn","LNGSHOT":"https://youtu.be/Cu6JU-kNmOU?si=jv6iYjF3fMM2jS2x","H//PE Princess":"https://youtu.be/4MmhtCroPEI?si=dUcemsQKhK-vnQVo","AtHeart":"https://youtu.be/9sqgpi74u7w?si=MY8_6I3x3V6JIPRI","tripleS":"https://youtu.be/uqJ6GDJSyfY?si=qUwLFwHFvTBjqKDs","THE BOYZ":"https://youtu.be/TCObtCLI35M","DAY6":"https://youtu.be/W9SBhNLTDVw?si=Hzsv6OletoYq6_oK","IVE":"https://youtu.be/Q9DcCRjkf1Y?si=vT1Ia--ofda9blti","Kiismet":"https://youtu.be/o2ddt3lhUC0?si=JtwAXcH3O6Q7OKp6","A2O LITE":"https://youtu.be/D968qfUZMUE?si=AmhsAXlsRvdEDVWJ","JASP.ER":"https://youtu.be/PWMQorLzFWc?si=XbUJeyilm42Ll2YF","BUZZ":"https://youtu.be/PjRRR94WbOE?si=AkVVmXOfMBYL-FAy","CODE ZiGU":"https://youtu.be/9YGmJm8fgcI?si=Y6b6mgF7JwRJcNTy","S2IT":"https://youtu.be/j8ijO7DiuK4?si=HZcM7d0HZzVCZodY","eyed":"https://youtu.be/JmgAuTJ0YwE?si=zAtDYn1Ale423Nb_","Xikers":"https://youtu.be/TU-yT_uMTic?si=vyGWQvNkftfxmy1z","TWS":"https://youtu.be/d1rWv8VeQO0?si=cQD1iBVVOAMN8RQT","Red hearts":"https://youtu.be/_P7jeSQP1fY?si=SyVEeNYnMqUa2Kvf","aSTRO /":"https://youtu.be/r9NARyvF2qY?si=JvjiYECPD7Hp7O3n","RESCENE /":"https://youtu.be/rsZwrTNklos?si=d06V3OnN_qVFMDSq","issue":"https://youtu.be/4vLAFe-TTks","JISOO":"https://youtu.be/sf02ugzPFE4?si=BUfdsABRsFpu46nG","LISA":"https://youtu.be/-5ZXrO_lYSA?si=uO3BtA5VSljgpVSD","YENA":"https://youtu.be/NOiyDlWl534?si=0eTZWWUYONZcDGxg","Jackson Wang":"https://youtu.be/KzM1arYmO4w","Jennie":"https://youtu.be/s466YCiHfKw?si=h_5CSpgEmha8JCVg","YVES":"https://youtu.be/5jvmNm73q5U?si=FeAPrJ4QSlsWH1SA","TXT":"https://youtu.be/9ieqMqYdxhg?si=-JTUbxdK7bSz33Sq","Hi-Fi Un!corn":"https://youtu.be/0u5h9aJ9j0A?si=MCx0ow_Tst0gnv0O","ODD YOUTH":"https://youtu.be/o62jpBdWeBM?si=s87p3H6saGF_EiL5","VAYONN":"https://youtu.be/pfmGAlGfQ0Y?si=4_5iqpu-OVg8S5qo","ALTERS":"https://youtu.be/VYpFhs5_5JY?si=dl0DCS3WJYSX9Ihr","MILLI":"https://youtu.be/azIBMFh_LPU?si=NMboF6M_Xz7cyGQ8","ARTMS":"https://youtu.be/5fNS_nqwVWo?si=_Ur2Xi8vgZArBGHx"};
 function normalizedGroupName(value) {
     return String(value || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 }
