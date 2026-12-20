@@ -9708,18 +9708,15 @@ function renderGroupPage(group, groupIndex) {
 
 function renderGroupGrid() {
     const grid = document.getElementById("groupGrid");
-    const oddYouthIndex = groupsData.findIndex(function(group) {
-        return normalize(group.name) === "odd youth";
+    const artmsIndex = groupsData.findIndex(function(group) {
+        return normalize(group.name) === "artms";
     });
-    const candyShopIndex = groupsData.findIndex(function(group) {
-        return normalize(group.name) === "candy shop";
+    const tomatomatIndex = groupsData.findIndex(function(group) {
+        return normalize(group.name) === "tomatomat";
     });
     const recentIndices = [];
-    if (candyShopIndex >= 0) recentIndices.push(candyShopIndex);
-    if (oddYouthIndex >= 0) recentIndices.push(oddYouthIndex);
-    for (let i = groupsData.length - 1; i >= 0 && recentIndices.length < 2; i--) {
-        if (recentIndices.indexOf(i) === -1) recentIndices.push(i);
-    }
+    if (artmsIndex >= 0) recentIndices.push(artmsIndex);
+    if (tomatomatIndex >= 0) recentIndices.push(tomatomatIndex);
     grid.innerHTML = recentIndices.map(function(index) {
         const group = groupsData[index];
         return "" +
@@ -11433,11 +11430,7 @@ document.head.appendChild(style);
   function pick(names){return names.map(function(n){return window.groupsData.find(function(g){return String(g.name).toUpperCase()===n;});}).filter(Boolean);}
   var grid=document.getElementById('groupGrid');
   if(grid){
-    var list=pick(['A I W E O','JUSTB']);
-    for(var i=window.groupsData.length-1;i>=0 && list.length<2;i--){
-      var g=window.groupsData[i];
-      if(g && !list.includes(g) && !(g.subcategories||[]).some(function(c){return /soloists/i.test(c);})) list.push(g);
-    }
+    var list=pick(['ARTMS','TOMATOMAT']);
     grid.innerHTML=list.map(card).join('');
   }
   var sg=document.getElementById('soloGrid');
