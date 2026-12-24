@@ -498,11 +498,18 @@ section {
 
 .group-members-row {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 8px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     margin-top: 16px;
 }
 
 .group-members-row span {
+    max-width: 100%;
+    min-width: 0;
     padding: 6px 12px;
     border-radius: 20px;
     background: rgba(255,255,255,.12);
@@ -510,6 +517,8 @@ section {
     color: white;
     font-size: 11px;
     font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
 }
 
 /* MUSIC VIDEOS / MV */
@@ -941,6 +950,43 @@ footer {
 
     .group-banner .group-content {
         min-height: 280px;
+    }
+
+    #groupGrid,
+    #soloGrid {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    #groupGrid .group-banner,
+    #groupGrid .group-content,
+    #groupGrid .group-members-row,
+    #soloGrid .group-banner,
+    #soloGrid .group-content,
+    #soloGrid .group-members-row {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    #groupGrid .group-content,
+    #soloGrid .group-content {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    #groupGrid .group-members-row,
+    #soloGrid .group-members-row {
+        gap: 5px;
+        margin-top: 10px;
+    }
+
+    #groupGrid .group-members-row span,
+    #soloGrid .group-members-row span {
+        padding: 5px 8px;
+        font-size: 10px;
     }
 }
 
@@ -1820,6 +1866,10 @@ footer {
             <span class="link-icon">◎</span>
             <span class="link-txt"><b>Instagram</b><small>@ibase_asianpop</small></span>
         </a>
+        <a class="link-row" href="mailto:ibaseasianpop.contact@gmail.com">
+            <span class="link-icon">✉</span>
+            <span class="link-txt"><b>E-mail IBASE</b><small>ibaseasianpop.contact@gmail.com</small></span>
+        </a>
     </div>
 </section>
 
@@ -2588,7 +2638,18 @@ const memberPhotos = {
     aoRiko: "assets/media/image-0551.webp",
     aoSuri: "assets/media/image-0552.webp",
     aoHikaru: "assets/media/image-0553.webp",
-    aoTsumiki: "assets/media/image-0554.webp"
+    aoTsumiki: "assets/media/image-0554.webp",
+    bmintBanner: "assets/media/babymint-banner.webp",
+    bmintChen: "assets/media/babymint-chen.webp",
+    bmintLin: "assets/media/babymint-lin.webp",
+    bmintLinChiu: "assets/media/babymint-linchiu.webp",
+    bmintLogo: "assets/media/babymint-logo.webp",
+    bmintPX: "assets/media/babymint-px.webp",
+    bmintSiena: "assets/media/babymint-siena.webp",
+    bmintTsao: "assets/media/babymint-tsao.webp",
+    bmintVikky: "assets/media/babymint-vikky.webp",
+    bmintXuxu: "assets/media/babymint-xuxu.webp",
+    bmintYun: "assets/media/babymint-yun.webp"
 };
 
 const groupsData = [
@@ -4873,6 +4934,31 @@ const groupsData = [
                 nationality: "Coréenne",
                 instagram: "Non communiqué"
             }
+        ],
+        anchor: "#groups"
+    },
+    {
+        name: "babyMINT",
+        category: "OTHER ASIAN POP",
+        subcategories: ["Tw-POP"],
+        agency: "HIM International Music (華研國際)",
+        debut: "20 août 2024 (single « BOOOOOORING »)",
+        fandomName: "Non communiqué",
+        origin: "Taïwan",
+        note: "Histoire : babyMINT (薄荷水晶) est un girl group taïwanais de 6 membres, produit par HIM International Music (華研國際). Il s'est formé grâce à NEXT GIRLZ, une compétition de survie entre six groupes de stagiaires diffusée sur YouTube en 2023 : le groupe n'a pas gagné l'émission, mais il a continué. Le 22 décembre 2023, il sort l'album commémoratif « babyMINT Loading...Fun! », avec les chansons de l'émission. Le 27 mai 2024, trois membres (Lin Chiu Hsien, Tsao Ching Ching et Chen Yan Ling) quittent le groupe. Les six membres actuelles débutent officiellement le 20 août 2024 avec le single « BOOOOOORING ». En 2026, babyMINT lance le projet « BBMission » : des singles par petits groupes de trois membres, comme « WIL:D » (avec la chanteuse JUD) et « I'm not perfect », puis le single à six « i ». Sources : KProfiles, NME, Last.fm, presse taïwanaise.",
+        bannerImg: memberPhotos.bmintBanner,
+        logoImg: memberPhotos.bmintLogo,
+        socials: { "Agence": "HIM International Music" },
+        members: [
+            { name: "LIN", photo: memberPhotos.bmintLin, role: "Leader", stageName: "LIN (粼粼)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "Non communiqué", story: "LIN est la leader de babyMINT. Elle a débuté à 16 ans en Corée du Sud avec le girl group Cherry Bullet, sous le nom Lin Lin, avant de rejoindre babyMINT." },
+            { name: "Vikky", photo: memberPhotos.bmintVikky, role: "Vocaliste", stageName: "Vikky (韋喬薺)", birthName: "Vicktoria Wei (韋喬薺)", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwano-française", instagram: "Non communiqué", story: "Vikky est d'origine taïwanaise et française. Elle a grandi à Paris et parle français, espagnol et anglais." },
+            { name: "Siena", photo: memberPhotos.bmintSiena, role: "Membre", stageName: "Siena (熙妍)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "Non communiqué" },
+            { name: "PX", photo: memberPhotos.bmintPX, role: "Membre", stageName: "PX (品妡), alias Pixie", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "Non communiqué" },
+            { name: "Xuxu", photo: memberPhotos.bmintXuxu, role: "Membre", stageName: "Xuxu (栩栩)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "@jouyangshiu", story: "Xuxu a été stagiaire chez Wildfire Entertainment. Elle est aussi mannequin." },
+            { name: "Yun", photo: memberPhotos.bmintYun, role: "Vocaliste, maknae (la plus jeune)", stageName: "Yun (丞妘)", birthName: "Chang Cheng Yun (張丞妘)", birthday: "23 mars 2009", zodiac: "Bélier", chineseZodiac: "Buffle", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "ESFP", nationality: "Taïwanaise", instagram: "@yuuuun_0323" },
+            { name: "Lin Chiu Hsien", status: "former", photo: memberPhotos.bmintLinChiu, role: "Ancienne membre (a quitté babyMINT le 27 mai 2024)", stageName: "Lin Chiu Hsien (林萩璇)", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "Non communiqué" },
+            { name: "Chen Yan Ling", status: "former", photo: memberPhotos.bmintChen, role: "Ancienne membre (a quitté babyMINT le 27 mai 2024)", stageName: "Chen Yan Ling", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "Non communiqué" },
+            { name: "Tsao Ching Ching", status: "former", photo: memberPhotos.bmintTsao, role: "Ancienne membre (a quitté babyMINT le 27 mai 2024)", stageName: "Tsao Ching Ching", birthName: "Non communiqué", birthday: "Non communiqué", zodiac: "Non communiqué", chineseZodiac: "Non communiqué", height: "Non communiqué", weight: "Non communiqué", bloodType: "Non communiqué", mbti: "Non communiqué", nationality: "Taïwanaise", instagram: "Non communiqué" }
         ],
         anchor: "#groups"
     },
@@ -9716,12 +9802,12 @@ function renderGroupGrid() {
     const artmsIndex = groupsData.findIndex(function(group) {
         return normalize(group.name) === "artms";
     });
-    const tomatomatIndex = groupsData.findIndex(function(group) {
-        return normalize(group.name) === "tomatomat";
+    const babyMintIndex = groupsData.findIndex(function(group) {
+        return normalize(group.name) === "babymint";
     });
     const recentIndices = [];
     if (artmsIndex >= 0) recentIndices.push(artmsIndex);
-    if (tomatomatIndex >= 0) recentIndices.push(tomatomatIndex);
+    if (babyMintIndex >= 0) recentIndices.push(babyMintIndex);
     grid.innerHTML = recentIndices.map(function(index) {
         const group = groupsData[index];
         return "" +
@@ -9734,7 +9820,7 @@ function renderGroupGrid() {
                     "<div class='group-badge'>" + group.subcategories.join(" · ").toUpperCase() + " · " + group.category + "</div>" +
                     (group.logoImg ? "" : "<h2 style='color:white;'>" + group.name + "</h2>") +
                     "<div class='group-members-row'>" +
-                        group.members.map(function(m) { return "<span>" + m.name + statusBadge(m, group) + "</span>"; }).join("") +
+                        (group.members||[]).filter(function(m) { return m.status !== "former"; }).map(function(m) { return "<span>" + m.name + statusBadge(m, group) + "</span>"; }).join("") +
                     "</div>" +
                 "</div>" +
             "</article>";
@@ -11331,7 +11417,7 @@ document.head.appendChild(style);
   window.renderGroupGrid = function(){
     const grid=document.getElementById("groupGrid");
     if(!grid)return;
-    const wanted=["A I W E O","JUSTB"];
+    const wanted=["ARTMS","babyMINT"];
     const selected=wanted.map(function(name){return groupsData.find(function(g){return g.name===name;});}).filter(Boolean);
     grid.innerHTML=selected.map(function(group){
       const index=groupsData.indexOf(group);
@@ -11342,7 +11428,7 @@ document.head.appendChild(style);
         (group.logoImg?"<div class='hero-logo-badge'"+(group.logoBg?" style='background:"+group.logoBg+"'":"")+"><img src='"+group.logoImg+"' alt='"+esc(group.name)+" logo'></div>":"")+
         "<div class='group-content'><div class='group-badge'>"+group.subcategories.join(" · ").toUpperCase()+" · "+group.category+"</div>"+
         (group.logoImg?"":"<h2 style='color:white'>"+esc(group.name)+"</h2>")+
-        "<div class='group-members-row'>"+group.members.map(function(m){return "<span>"+esc(m.name)+(typeof statusBadge==="function"?statusBadge(m, group):"")+"</span>";}).join("")+"</div></div></article>";
+        "<div class='group-members-row'>"+(group.members||[]).filter(function(m){return m.status!=="former";}).map(function(m){return "<span>"+esc(m.name)+(typeof statusBadge==="function"?statusBadge(m, group):"")+"</span>";}).join("")+"</div></div></article>";
     }).join("");
   };
   window.renderGroupGrid();
@@ -11421,7 +11507,7 @@ document.head.appendChild(style);
   function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function card(g){
     var idx=window.groupsData.indexOf(g);
-    var members=(g.members||[]).map(function(m){return '<span>'+esc(m.name)+'</span>';}).join('');
+    var members=(g.members||[]).filter(function(m){return m.status!=='former';}).map(function(m){return '<span>'+esc(m.name)+'</span>';}).join('');
     var logo=g.logoImg?'<div class="hero-logo-badge"'+(g.logoBg?' style="background:'+esc(g.logoBg)+'"':'')+'><img src="'+g.logoImg+'" alt="'+esc(g.name)+' logo"></div>':'';
     return '<article class="group-banner" data-open-group="'+idx+'">'+
      '<img class="group-bg" src="'+g.bannerImg+'" alt="'+esc(g.name)+'">'+
@@ -11435,7 +11521,7 @@ document.head.appendChild(style);
   function pick(names){return names.map(function(n){return window.groupsData.find(function(g){return String(g.name).toUpperCase()===n;});}).filter(Boolean);}
   var grid=document.getElementById('groupGrid');
   if(grid){
-    var list=pick(['ARTMS','TOMATOMAT']);
+    var list=pick(['ARTMS','BABYMINT']);
     grid.innerHTML=list.map(card).join('');
   }
   var sg=document.getElementById('soloGrid');
